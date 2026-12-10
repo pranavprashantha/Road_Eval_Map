@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
-
 :root {
   --title: #1F2937;
   --nav-bar: #FEFEFE;
@@ -23,11 +21,17 @@
   --about-background: #F1F5F9;
   --classifications-background: #F5F1E4;
 
-  --class-excellent: #3F7A45;
-  --class-good: #A9C9A6;
+  --class-excellent: #2E7D32;
+  --class-good: #7CB342;
   --class-fair: #EAB308;
   --class-poor: #E0785A;
   --class-critical: #DC2626;
+}
+
+/* These used to come from the Vite starter CSS in index.css */
+.landing a {
+  font-weight: 500;
+  text-decoration: none;
 }
 
 .top {
@@ -202,6 +206,7 @@
 
 .How {
   background-color: var(--how-background);
+  color: rgba(255, 255, 255, 0.87);
   display: flex;
   justify-content: center;
   align-items: center;

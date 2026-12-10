@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import "./Landing.css";
 import { Link } from "react-router-dom";
 import { Map, Camera, Brain, ChartColumn } from 'lucide-react';
@@ -23,15 +22,11 @@ export default function Landing() {
   ]
 
   return (
-    <>
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
-    </style>
-    <body id="root">
+    <div className="landing">
       <header className="top">
         <nav className="nav-bar">
           <div className="nav-name">
-            <span>Strata | Road Infrastructure Assessment</span>
+            <span>StreetGrade | Road Infrastructure Assessment</span>
           </div>
 
           <div className="nav-links">
@@ -64,7 +59,7 @@ export default function Landing() {
             </div>
 
             <div className="hero-picture">
-              <img src={road_img} className="hero-img"></img>
+              <img src={road_img} className="hero-img" alt="Aerial view of a roundabout and the roads around it" />
             </div>
 
           </div>
@@ -76,8 +71,8 @@ export default function Landing() {
           <p className="step-explain">Our ML-powered system transforms street imagery into actionable road condition data</p>
           <div className="how-diagram">
             {process.map((step, index) => (
-              <div className="step-block">
-                <div key={step.label} className="step">
+              <div key={step.label} className="step-block">
+                <div className="step">
                   <div className="step-icon-div">
                     <step.icon className="step-icon"></step.icon>
                   </div>
@@ -200,7 +195,6 @@ export default function Landing() {
         </section>
 
       </main>
-    </body>
-    </>
+    </div>
   )
 }

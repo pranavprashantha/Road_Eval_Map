@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Photo coming soon">
+  <rect width="320" height="200" fill="#EEF2EC"/>
+  <rect y="120" width="320" height="80" fill="#DDE3D8"/>
+  <polygon points="130,120 190,120 290,200 30,200" fill="#B8BFB4"/>
+  <rect x="157" y="128" width="6" height="12" fill="#FFFFFF"/>
+  <rect x="156" y="150" width="8" height="16" fill="#FFFFFF"/>
+  <rect x="155" y="176" width="10" height="20" fill="#FFFFFF"/>
+  <circle cx="160" cy="62" r="22" fill="none" stroke="#8D9F90" stroke-width="4"/>
+  <circle cx="160" cy="62" r="8" fill="#8D9F90"/>
+  <text x="160" y="108" text-anchor="middle" font-family="Arimo, Arial, sans-serif" font-size="15" fill="#5D7861">Photo coming soon</text>
+</svg>
