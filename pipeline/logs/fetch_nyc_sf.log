@@ -1,0 +1,254 @@
+2026-12-10 03:19:27  Mapillary token: found. Starting fetch (pid 108951)
+2026-12-10 03:19:27  NYC: starting, 900 sampled segments
+2026-12-10 03:19:27  NYC: 25/900 done (already cached 25, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:27  NYC: 50/900 done (already cached 50, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:27  NYC: 75/900 done (already cached 75, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:27  NYC: 100/900 done (already cached 100, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:27  NYC: 125/900 done (already cached 125, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:27  NYC: 150/900 done (already cached 150, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 03:19:47  NYC: 175/900 done (already cached 165, fetched 10, failed 0, no line 0), API calls so far 10
+2026-12-10 03:20:19  NYC: 200/900 done (already cached 165, fetched 35, failed 0, no line 0), API calls so far 35
+2026-12-10 03:20:52  NYC: 225/900 done (already cached 165, fetched 60, failed 0, no line 0), API calls so far 60
+2026-12-10 03:21:49  NYC: 250/900 done (already cached 165, fetched 85, failed 0, no line 0), API calls so far 89
+2026-12-10 03:22:16  NYC: 275/900 done (already cached 165, fetched 110, failed 0, no line 0), API calls so far 114
+2026-12-10 03:22:58  NYC: 300/900 done (already cached 165, fetched 135, failed 0, no line 0), API calls so far 139
+2026-12-10 03:23:41  NYC: 325/900 done (already cached 165, fetched 160, failed 0, no line 0), API calls so far 168
+2026-12-10 03:24:10  NYC: 350/900 done (already cached 165, fetched 185, failed 0, no line 0), API calls so far 193
+2026-12-10 03:24:50  NYC: 375/900 done (already cached 165, fetched 210, failed 0, no line 0), API calls so far 222
+2026-12-10 03:25:19  NYC: 400/900 done (already cached 165, fetched 235, failed 0, no line 0), API calls so far 247
+2026-12-10 03:26:04  NYC: 425/900 done (already cached 165, fetched 260, failed 0, no line 0), API calls so far 272
+2026-12-10 03:27:07  NYC: 450/900 done (already cached 165, fetched 285, failed 0, no line 0), API calls so far 297
+2026-12-10 03:27:54  NYC: 475/900 done (already cached 165, fetched 310, failed 0, no line 0), API calls so far 322
+2026-12-10 03:29:27  NYC: 500/900 done (already cached 165, fetched 335, failed 0, no line 0), API calls so far 355
+2026-12-10 03:30:18  NYC: 525/900 done (already cached 165, fetched 360, failed 0, no line 0), API calls so far 380
+2026-12-10 03:30:59  NYC: 550/900 done (already cached 165, fetched 385, failed 0, no line 0), API calls so far 405
+2026-12-10 03:32:08  NYC: 575/900 done (already cached 165, fetched 410, failed 0, no line 0), API calls so far 434
+2026-12-10 03:33:00  NYC: 600/900 done (already cached 165, fetched 435, failed 0, no line 0), API calls so far 459
+2026-12-10 03:33:52  NYC: 625/900 done (already cached 165, fetched 460, failed 0, no line 0), API calls so far 484
+2026-12-10 03:34:43  NYC: 650/900 done (already cached 165, fetched 485, failed 0, no line 0), API calls so far 509
+2026-12-10 03:35:44  NYC: 675/900 done (already cached 165, fetched 510, failed 0, no line 0), API calls so far 534
+2026-12-10 03:36:43  NYC: 700/900 done (already cached 165, fetched 535, failed 0, no line 0), API calls so far 559
+2026-12-10 03:38:16  NYC: 725/900 done (already cached 165, fetched 560, failed 0, no line 0), API calls so far 592
+2026-12-10 03:38:59  NYC: 750/900 done (already cached 165, fetched 585, failed 0, no line 0), API calls so far 617
+2026-12-10 03:39:45  NYC: 775/900 done (already cached 165, fetched 610, failed 0, no line 0), API calls so far 642
+2026-12-10 03:40:54  NYC: 800/900 done (already cached 165, fetched 635, failed 0, no line 0), API calls so far 667
+2026-12-10 03:41:54  NYC: 825/900 done (already cached 165, fetched 660, failed 0, no line 0), API calls so far 692
+2026-12-10 03:42:58  NYC: 850/900 done (already cached 165, fetched 685, failed 0, no line 0), API calls so far 717
+2026-12-10 03:44:12  NYC: 875/900 done (already cached 165, fetched 710, failed 0, no line 0), API calls so far 746
+2026-12-10 03:45:03  NYC: 900/900 done (already cached 165, fetched 735, failed 0, no line 0), API calls so far 771
+2026-12-10 03:45:03  NYC: finished. already cached 165, fetched now 735, no line 0
+2026-12-10 03:45:03  SF: starting, 900 sampled segments
+2026-12-10 03:48:02  SF: segment 8744101 failed: HTTP 500
+2026-12-10 03:51:09  SF: segment 12473000 failed: HTTP 500
+2026-12-10 03:52:51  SF: 25/900 done (already cached 0, fetched 23, failed 2, no line 0), API calls so far 826
+2026-12-10 03:55:07  SF: 50/900 done (already cached 0, fetched 48, failed 2, no line 0), API calls so far 855
+2026-12-10 03:58:17  SF: 75/900 done (already cached 0, fetched 73, failed 2, no line 0), API calls so far 892
+2026-12-10 04:02:17  SF: segment 3529000 failed: HTTP 500
+2026-12-10 04:05:33  SF: segment 10461000 failed: HTTP 500
+2026-12-10 04:08:04  SF: segment 5655000 failed: HTTP 500
+2026-12-10 04:08:09  SF: 100/900 done (already cached 0, fetched 95, failed 5, no line 0), API calls so far 951
+2026-12-10 04:11:51  SF: segment 12194000 failed: HTTP 500
+2026-12-10 04:16:12  SF: segment 9087000 failed: HTTP 500
+2026-12-10 04:18:43  SF: 125/900 done (already cached 0, fetched 118, failed 7, no line 0), API calls so far 1008
+2026-12-10 04:24:13  SF: segment 4286000 failed: HTTP 500
+2026-12-10 04:25:05  SF: 150/900 done (already cached 0, fetched 142, failed 8, no line 0), API calls so far 1060
+2026-12-10 04:27:36  SF: segment 8744102 failed: HTTP 500
+2026-12-10 04:28:41  SF: 175/900 done (already cached 0, fetched 166, failed 9, no line 0), API calls so far 1092
+2026-12-10 04:30:52  SF: segment 11664000 failed: HTTP 500
+2026-12-10 04:34:34  SF: segment 2864000 failed: HTTP 500
+2026-12-10 04:39:01  SF: segment 6109000 failed: HTTP 500
+2026-12-10 04:39:33  SF: 200/900 done (already cached 0, fetched 188, failed 12, no line 0), API calls so far 1155
+2026-12-10 04:41:20  SF: 225/900 done (already cached 0, fetched 213, failed 12, no line 0), API calls so far 1192
+2026-12-10 04:42:45  SF: 250/900 done (already cached 0, fetched 238, failed 12, no line 0), API calls so far 1221
+2026-12-10 04:46:10  SF: segment 134000 failed: HTTP 500
+2026-12-10 04:46:20  SF: 275/900 done (already cached 0, fetched 262, failed 13, no line 0), API calls so far 1259
+2026-12-10 04:48:44  SF: segment 7753000 failed: HTTP 500
+2026-12-10 04:50:32  SF: 300/900 done (already cached 0, fetched 286, failed 14, no line 0), API calls so far 1297
+2026-12-10 04:52:19  SF: 325/900 done (already cached 0, fetched 311, failed 14, no line 0), API calls so far 1330
+2026-12-10 04:55:56  SF: segment 9091000 failed: HTTP 500
+2026-12-10 04:58:16  SF: 350/900 done (already cached 0, fetched 335, failed 15, no line 0), API calls so far 1389
+2026-12-10 05:03:48  SF: segment 2863000 failed: HTTP 500
+2026-12-10 05:05:44  SF: 375/900 done (already cached 0, fetched 359, failed 16, no line 0), API calls so far 1457
+2026-12-10 05:10:34  SF: 400/900 done (already cached 0, fetched 384, failed 16, no line 0), API calls so far 1519
+2026-12-10 05:14:18  SF: segment 10454000 failed: HTTP 500
+2026-12-10 05:14:44  SF: 425/900 done (already cached 0, fetched 408, failed 17, no line 0), API calls so far 1560
+2026-12-10 05:19:42  SF: segment 4570000 failed: HTTP 500
+2026-12-10 05:19:50  SF: 450/900 done (already cached 0, fetched 432, failed 18, no line 0), API calls so far 1606
+2026-12-10 05:23:40  SF: 475/900 done (already cached 0, fetched 457, failed 18, no line 0), API calls so far 1667
+2026-12-10 05:26:09  SF: 500/900 done (already cached 0, fetched 482, failed 18, no line 0), API calls so far 1700
+2026-12-10 05:28:28  SF: segment 7759000 failed: HTTP 500
+2026-12-10 05:30:04  SF: 525/900 done (already cached 0, fetched 506, failed 19, no line 0), API calls so far 1742
+2026-12-10 05:31:37  SF: 550/900 done (already cached 0, fetched 531, failed 19, no line 0), API calls so far 1771
+2026-12-10 05:33:43  SF: 575/900 done (already cached 0, fetched 556, failed 19, no line 0), API calls so far 1808
+2026-12-10 05:36:17  SF: segment 8547000 failed: HTTP 500
+2026-12-10 05:38:37  SF: 600/900 done (already cached 0, fetched 580, failed 20, no line 0), API calls so far 1849
+2026-12-10 05:42:04  SF: segment 3430000 failed: HTTP 500
+2026-12-10 05:42:58  SF: 625/900 done (already cached 0, fetched 604, failed 21, no line 0), API calls so far 1893
+2026-12-10 05:45:26  SF: segment 7757000 failed: HTTP 500
+2026-12-10 05:46:02  SF: 650/900 done (already cached 0, fetched 628, failed 22, no line 0), API calls so far 1923
+2026-12-10 05:48:07  SF: 675/900 done (already cached 0, fetched 653, failed 22, no line 0), API calls so far 1960
+2026-12-10 05:50:21  SF: segment 11546000 failed: HTTP 500
+2026-12-10 05:51:16  SF: 700/900 done (already cached 0, fetched 677, failed 23, no line 0), API calls so far 1990
+2026-12-10 05:52:52  SF: 725/900 done (already cached 0, fetched 702, failed 23, no line 0), API calls so far 2023
+2026-12-10 05:54:01  SF: 750/900 done (already cached 0, fetched 727, failed 23, no line 0), API calls so far 2048
+2026-12-10 05:54:58  SF: 775/900 done (already cached 0, fetched 752, failed 23, no line 0), API calls so far 2073
+2026-12-10 05:56:54  SF: 800/900 done (already cached 0, fetched 777, failed 23, no line 0), API calls so far 2110
+2026-12-10 05:58:47  SF: 825/900 done (already cached 0, fetched 802, failed 23, no line 0), API calls so far 2147
+2026-12-10 06:01:08  SF: segment 9303000 failed: HTTP 500
+2026-12-10 06:02:39  SF: 850/900 done (already cached 0, fetched 826, failed 24, no line 0), API calls so far 2187
+2026-12-10 06:06:14  SF: segment 5663000 failed: HTTP 500
+2026-12-10 06:06:37  SF: 875/900 done (already cached 0, fetched 850, failed 25, no line 0), API calls so far 2226
+2026-12-10 06:07:39  SF: 900/900 done (already cached 0, fetched 875, failed 25, no line 0), API calls so far 2251
+2026-12-10 06:07:39  SF: retrying 25 failed segments once
+2026-12-10 07:07:48  SF: after retry, still failed 25
+2026-12-10 07:07:48  SF: finished. already cached 0, fetched now 875, no line 0
+2026-12-10 07:07:48  ALL DONE. Mapillary API calls this run: 2476, errors logged: 50
+2026-12-10 07:07:48    error: SF 8744101 -> HTTP 500
+2026-12-10 07:07:48    error: SF 12473000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 3529000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 10461000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 5655000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 12194000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 9087000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 4286000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 8744102 -> HTTP 500
+2026-12-10 07:07:48    error: SF 11664000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 2864000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 6109000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 134000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 7753000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 9091000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 2863000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 10454000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 4570000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 7759000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 8547000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 3430000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 7757000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 11546000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 9303000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 5663000 -> HTTP 500
+2026-12-10 07:07:48    error: SF 8744101 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 12473000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 3529000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 10461000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 5655000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 12194000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 9087000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 4286000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 8744102 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 11664000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 2864000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 6109000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 134000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 7753000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 9091000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 2863000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 10454000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 4570000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 7759000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 8547000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 3430000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 7757000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 11546000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 9303000 -> retry: HTTP 500
+2026-12-10 07:07:48    error: SF 5663000 -> retry: HTTP 500
+----- rerun (split boxes on 5xx) -----
+2026-12-10 07:08:15  Mapillary token: found. Starting fetch (pid 149729)
+2026-12-10 07:08:15  NYC: starting, 900 sampled segments
+2026-12-10 07:08:15  NYC: 25/900 done (already cached 25, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 50/900 done (already cached 50, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 75/900 done (already cached 75, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 100/900 done (already cached 100, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 125/900 done (already cached 125, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 150/900 done (already cached 150, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 175/900 done (already cached 175, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 200/900 done (already cached 200, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 225/900 done (already cached 225, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 250/900 done (already cached 250, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 275/900 done (already cached 275, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 300/900 done (already cached 300, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 325/900 done (already cached 325, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 350/900 done (already cached 350, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 375/900 done (already cached 375, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 400/900 done (already cached 400, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 425/900 done (already cached 425, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 450/900 done (already cached 450, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 475/900 done (already cached 475, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 500/900 done (already cached 500, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 525/900 done (already cached 525, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 550/900 done (already cached 550, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 575/900 done (already cached 575, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 600/900 done (already cached 600, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 625/900 done (already cached 625, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 650/900 done (already cached 650, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 675/900 done (already cached 675, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 700/900 done (already cached 700, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 725/900 done (already cached 725, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 750/900 done (already cached 750, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 775/900 done (already cached 775, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 800/900 done (already cached 800, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 825/900 done (already cached 825, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 850/900 done (already cached 850, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 875/900 done (already cached 875, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: 900/900 done (already cached 900, fetched 0, failed 0, no line 0), API calls so far 0
+2026-12-10 07:08:15  NYC: finished. already cached 900, fetched now 0, no line 0
+2026-12-10 07:08:15  SF: starting, 900 sampled segments
+2026-12-10 07:10:12  SF: segment 8744101 failed: HTTP 500
+2026-12-10 07:12:28  SF: segment 12473000 failed: HTTP 500
+2026-12-10 07:12:28  SF: 25/900 done (already cached 23, fetched 0, failed 2, no line 0), API calls so far 18
+2026-12-10 07:12:28  SF: 50/900 done (already cached 48, fetched 0, failed 2, no line 0), API calls so far 18
+2026-12-10 07:12:28  SF: 75/900 done (already cached 73, fetched 0, failed 2, no line 0), API calls so far 18
+2026-12-10 07:14:52  SF: segment 3529000 failed: HTTP 500
+2026-12-10 07:16:53  SF: segment 10461000 failed: HTTP 500
+2026-12-10 07:20:36  SF: segment 5655000 failed: HTTP 500
+2026-12-10 07:20:36  SF: 100/900 done (already cached 95, fetched 0, failed 5, no line 0), API calls so far 48
+2026-12-10 07:22:51  SF: segment 12194000 failed: HTTP 500
+2026-12-10 07:25:34  SF: segment 9087000 failed: HTTP 500
+2026-12-10 07:25:34  SF: 125/900 done (already cached 118, fetched 0, failed 7, no line 0), API calls so far 71
+2026-12-10 07:27:40  SF: segment 4286000 failed: HTTP 500
+2026-12-10 07:27:40  SF: 150/900 done (already cached 142, fetched 0, failed 8, no line 0), API calls so far 78
+2026-12-10 07:30:15  SF: segment 8744102 failed: HTTP 500
+2026-12-10 07:30:15  SF: 175/900 done (already cached 166, fetched 0, failed 9, no line 0), API calls so far 89
+2026-12-10 07:34:04  SF: segment 11664000 failed: HTTP 500
+2026-12-10 07:37:18  SF: segment 2864000 failed: HTTP 500
+2026-12-10 07:40:17  SF: segment 6109000 failed: HTTP 500
+2026-12-10 07:40:17  SF: 200/900 done (already cached 188, fetched 0, failed 12, no line 0), API calls so far 130
+2026-12-10 07:40:17  SF: 225/900 done (already cached 213, fetched 0, failed 12, no line 0), API calls so far 130
+2026-12-10 07:40:17  SF: 250/900 done (already cached 238, fetched 0, failed 12, no line 0), API calls so far 130
+2026-12-10 07:44:05  SF: segment 134000 failed: HTTP 500
+2026-12-10 07:44:05  SF: 275/900 done (already cached 262, fetched 0, failed 13, no line 0), API calls so far 143
+2026-12-10 07:46:31  SF: segment 7753000 failed: HTTP 500
+2026-12-10 07:46:31  SF: 300/900 done (already cached 286, fetched 0, failed 14, no line 0), API calls so far 154
+2026-12-10 07:46:31  SF: 325/900 done (already cached 311, fetched 0, failed 14, no line 0), API calls so far 154
+2026-12-10 07:51:10  SF: segment 9091000 failed: HTTP 500
+2026-12-10 07:51:10  SF: 350/900 done (already cached 335, fetched 0, failed 15, no line 0), API calls so far 170
+2026-12-10 07:53:55  SF: segment 2863000 failed: HTTP 500
+2026-12-10 07:53:55  SF: 375/900 done (already cached 359, fetched 0, failed 16, no line 0), API calls so far 182
+2026-12-10 07:53:55  SF: 400/900 done (already cached 384, fetched 0, failed 16, no line 0), API calls so far 182
+2026-12-10 07:56:25  SF: segment 10454000 failed: HTTP 500
+2026-12-10 07:56:25  SF: 425/900 done (already cached 408, fetched 0, failed 17, no line 0), API calls so far 191
+2026-12-10 08:02:33  SF: segment 4570000 failed: HTTP 500
+2026-12-10 08:02:33  SF: 450/900 done (already cached 432, fetched 0, failed 18, no line 0), API calls so far 208
+2026-12-10 08:02:33  SF: 475/900 done (already cached 457, fetched 0, failed 18, no line 0), API calls so far 208
+2026-12-10 08:02:33  SF: 500/900 done (already cached 482, fetched 0, failed 18, no line 0), API calls so far 208
+2026-12-10 08:07:02  SF: segment 7759000 failed: HTTP 500
+2026-12-10 08:07:02  SF: 525/900 done (already cached 506, fetched 0, failed 19, no line 0), API calls so far 220
+2026-12-10 08:07:02  SF: 550/900 done (already cached 531, fetched 0, failed 19, no line 0), API calls so far 220
+2026-12-10 08:07:02  SF: 575/900 done (already cached 556, fetched 0, failed 19, no line 0), API calls so far 220
+2026-12-10 08:12:53  SF: segment 8547000 failed: HTTP 500
+2026-12-10 08:12:53  SF: 600/900 done (already cached 580, fetched 0, failed 20, no line 0), API calls so far 238
+2026-12-10 08:16:34  SF: segment 3430000 failed: HTTP 500
+2026-12-10 08:16:34  SF: 625/900 done (already cached 604, fetched 0, failed 21, no line 0), API calls so far 259
+2026-12-10 08:20:28  SF: segment 7757000 failed: HTTP 500
+2026-12-10 08:20:28  SF: 650/900 done (already cached 628, fetched 0, failed 22, no line 0), API calls so far 272
+2026-12-10 08:20:28  SF: 675/900 done (already cached 653, fetched 0, failed 22, no line 0), API calls so far 272
+2026-12-10 08:24:18  SF: segment 11546000 failed: HTTP 500
+2026-12-10 08:24:18  SF: 700/900 done (already cached 677, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:24:18  SF: 725/900 done (already cached 702, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:24:18  SF: 750/900 done (already cached 727, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:24:18  SF: 775/900 done (already cached 752, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:24:18  SF: 800/900 done (already cached 777, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:24:18  SF: 825/900 done (already cached 802, fetched 0, failed 23, no line 0), API calls so far 284
+2026-12-10 08:26:38  SF: segment 9303000 failed: HTTP 500
+2026-12-10 08:26:38  SF: 850/900 done (already cached 826, fetched 0, failed 24, no line 0), API calls so far 292
