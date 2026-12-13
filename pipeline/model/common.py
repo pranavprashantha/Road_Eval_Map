@@ -6,6 +6,7 @@ Rules used everywhere (see results.md):
   - Main metric = balanced accuracy. Also macro-F1 and a confusion matrix,
     at photo level and at road level (road = mean of its photos' class probabilities).
 """
+import sys
 import json
 from pathlib import Path
 
@@ -13,6 +14,9 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import balanced_accuracy_score, f1_score, confusion_matrix, roc_auc_score
 from sklearn.model_selection import StratifiedGroupKFold
+
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # for pipeline/labels.py
+import labels  # noqa: E402
 
 project_dir = Path(__file__).resolve().parent.parent.parent
 data_dir = project_dir / "data"
@@ -45,6 +49,9 @@ def load_photos(use_clip=True):
       path_384 the 384 px crop (same image as path_768, smaller)
       clip_ok  CLIP quality check (True if clip_quality.csv is missing or use_clip is False)
       usable   quality_ok and clip_ok
+      gap_days days between the photo and its rating date
+      fresh_ok False for Detroit PASER 9-10 photos taken before the rating day
+               (labels.detroit_fresh_photo_ok; only used when scoring Detroit)
     The row order is the manifest order; feature files use the same order."""
     df = pd.read_csv(manifest_path, dtype={"image_id": str, "segment_id": str})
     df["road"] = df["city"] + "_" + df["segment_id"]
@@ -61,6 +68,18 @@ def load_photos(use_clip=True):
             flags.append(ok.get(image_id, True))
         df["clip_ok"] = flags
     df["usable"] = df["quality_ok"] & df["clip_ok"]
+    # days between the photo and the rating it got (label freshness)
+    captured_day = pd.to_datetime(df["captured_at"]).dt.normalize()
+    df["gap_days"] = (captured_day - pd.to_datetime(df["rating_date"])).dt.days.abs()
+    # Detroit PASER 9-10: photo must be taken on or after the rating day (labels.py)
+    fresh = []
+    for city, rating, captured, rating_day in zip(df["city"], df["rating"], df["captured_at"],
+                                                  df["rating_date"]):
+        if city != test_city:
+            fresh.append(True)
+        else:
+            fresh.append(labels.detroit_fresh_photo_ok(float(rating), captured, rating_day))
+    df["fresh_ok"] = fresh
     return df
 
 
@@ -72,6 +91,20 @@ def train_part(df):
 def test_part(df):
     """Usable Detroit photos (test only)."""
     return df[(df["city"] == test_city) & df["usable"]]
+
+
+def detroit_split(test_df):
+    """Split usable Detroit photos by road: 'calib' (about 25% of roads, stratified by class)
+    and 'test' (the other 75%). Calibration may only be fit on 'calib'; all Detroit scores
+    from the calibration step on are reported on 'test' only. Fixed seed, so it never changes.
+    Returns a numpy array of 'calib' / 'test' per row of test_df."""
+    splitter = StratifiedGroupKFold(n_splits=4, shuffle=True, random_state=seed)
+    part = np.array(["test"] * len(test_df), dtype=object)
+    for k, (_, idx) in enumerate(splitter.split(np.zeros(len(test_df)), test_df["class"].values,
+                                                test_df["road"].values)):
+        if k == 0:
+            part[idx] = "calib"
+    return part
 
 
 def make_folds(train_df, n_splits=n_folds, seed_value=seed):

@@ -89,6 +89,18 @@ def detroit_photo_ok(captured, evalyear):
     return day_gap(captured, detroit_rating_day(evalyear)) <= detroit_window_days
 
 
+detroit_fresh_min_paser = 9  # PASER 9-10 = recently rebuilt / repaved
+
+
+def detroit_fresh_photo_ok(paser, captured, rating_day):
+    """Recently repaved Detroit roads (PASER 9-10): only photos taken on or after the rating day
+    show the new surface. Earlier photos often show the old broken road or road works, so they
+    are dropped. Other ratings always pass. (Used by the model code, not by the notebooks.)"""
+    if paser < detroit_fresh_min_paser:
+        return True
+    return pd.Timestamp(captured).normalize() >= pd.Timestamp(rating_day).normalize()
+
+
 def treatment_between(day_a, day_b, treatment_days):
     """True if a repaving date lies between the two dates (the end days count too)."""
     start = min(pd.Timestamp(day_a).normalize(), pd.Timestamp(day_b).normalize())

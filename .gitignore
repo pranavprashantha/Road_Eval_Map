@@ -3,3 +3,6 @@
 BACKEND_CONTRACT.md
 FRONTEND_PLAN.md
 data/
+frontend/public/images/*.jpg
+__pycache__/
+pipeline/logs/
