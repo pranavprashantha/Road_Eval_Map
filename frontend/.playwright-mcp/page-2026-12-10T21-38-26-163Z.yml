@@ -1,0 +1,55 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - region "Map" [active] [ref=f2e5] [cursor=pointer]
+    - generic:
+      - generic [ref=f2e16]:
+        - button "Zoom in" [ref=f2e17] [cursor=pointer]
+        - button "Zoom out" [ref=f2e19] [cursor=pointer]
+      - group [ref=f2e6]:
+        - generic "Toggle attribution" [ref=f2e7] [cursor=pointer]
+  - generic:
+    - strong: North Lamar Boulevard Service Road
+    - generic: Excellent
+  - banner [ref=f2e10]:
+    - generic [ref=f2e11]:
+      - link "StreetGrade" [ref=f2e12] [cursor=pointer]:
+        - /url: /
+      - generic "Ratings in this file are randomly generated placeholders" [ref=f2e22]: Sample data
+    - search [ref=f2e13]:
+      - combobox "Search for a street by name" [ref=f2e14]
+  - generic [ref=f2e23]:
+    - button "Road condition −" [expanded] [ref=f2e24] [cursor=pointer]:
+      - generic [ref=f2e25]: Road condition
+      - generic [ref=f2e26]: −
+    - generic [ref=f2e27]:
+      - list [ref=f2e28]:
+        - listitem [ref=f2e29]:
+          - button "Excellent 1,100" [pressed] [ref=f2e30] [cursor=pointer]:
+            - generic [ref=f2e32]: Excellent
+            - generic [ref=f2e33]: 1,100
+        - listitem [ref=f2e34]:
+          - button "Good 1,059" [pressed] [ref=f2e35] [cursor=pointer]:
+            - generic [ref=f2e37]: Good
+            - generic [ref=f2e38]: 1,059
+        - listitem [ref=f2e39]:
+          - button "Fair 1,083" [pressed] [ref=f2e40] [cursor=pointer]:
+            - generic [ref=f2e42]: Fair
+            - generic [ref=f2e43]: 1,083
+        - listitem [ref=f2e44]:
+          - button "Poor 1,003" [pressed] [ref=f2e45] [cursor=pointer]:
+            - generic [ref=f2e47]: Poor
+            - generic [ref=f2e48]: 1,003
+        - listitem [ref=f2e49]:
+          - button "Critical 1,069" [pressed] [ref=f2e50] [cursor=pointer]:
+            - generic [ref=f2e52]: Critical
+            - generic [ref=f2e53]: 1,069
+        - listitem [ref=f2e54]:
+          - button "No data 1,669" [pressed] [ref=f2e55] [cursor=pointer]:
+            - generic [ref=f2e57]: No data
+            - generic [ref=f2e58]: 1,669
+      - generic [ref=f2e59]:
+        - generic [ref=f2e60]:
+          - text: "Min. confidence:"
+          - strong [ref=f2e61]: 0%
+        - 'slider "Min. confidence: 0%" [ref=f2e62]': "0"
+      - paragraph [ref=f2e63]: Click a class to show or hide it. Faded lines are less certain.

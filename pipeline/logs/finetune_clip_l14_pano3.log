@@ -1,0 +1,15 @@
+train 3049 photos / 565 roads, val 761 photos / 141 roads
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+trainable: body 26.0 M, head 2307
+{"epoch": 1, "train_loss": 1.0929, "val_bal_acc": 0.3618, "val_road_bal_acc": 0.3324, "val_pano_bal_acc": 0.3022, "val_flat_bal_acc": 0.3837, "seconds": 34}
+{"epoch": 2, "train_loss": 1.0353, "val_bal_acc": 0.3571, "val_road_bal_acc": 0.3529, "val_pano_bal_acc": 0.3, "val_flat_bal_acc": 0.3863, "seconds": 33}
+{"epoch": 3, "train_loss": 0.9666, "val_bal_acc": 0.4167, "val_road_bal_acc": 0.4075, "val_pano_bal_acc": 0.3938, "val_flat_bal_acc": 0.4345, "seconds": 33}
+{"epoch": 4, "train_loss": 0.8898, "val_bal_acc": 0.4282, "val_road_bal_acc": 0.4629, "val_pano_bal_acc": 0.3939, "val_flat_bal_acc": 0.4486, "seconds": 33}
+{"epoch": 5, "train_loss": 0.8525, "val_bal_acc": 0.4591, "val_road_bal_acc": 0.4417, "val_pano_bal_acc": 0.4215, "val_flat_bal_acc": 0.4829, "seconds": 33}
+{"epoch": 6, "train_loss": 0.7998, "val_bal_acc": 0.4421, "val_road_bal_acc": 0.465, "val_pano_bal_acc": 0.41, "val_flat_bal_acc": 0.463, "seconds": 33}
+{"epoch": 7, "train_loss": 0.757, "val_bal_acc": 0.4442, "val_road_bal_acc": 0.4518, "val_pano_bal_acc": 0.411, "val_flat_bal_acc": 0.465, "seconds": 34}
+{"epoch": 8, "train_loss": 0.7321, "val_bal_acc": 0.4303, "val_road_bal_acc": 0.4232, "val_pano_bal_acc": 0.3989, "val_flat_bal_acc": 0.4534, "seconds": 34}
+{"epoch": 9, "train_loss": 0.7073, "val_bal_acc": 0.4395, "val_road_bal_acc": 0.4202, "val_pano_bal_acc": 0.4257, "val_flat_bal_acc": 0.4505, "seconds": 35}
+{"epoch": 10, "train_loss": 0.7066, "val_bal_acc": 0.4361, "val_road_bal_acc": 0.4232, "val_pano_bal_acc": 0.4227, "val_flat_bal_acc": 0.4479, "seconds": 35}
+early stop
+best val bal acc 0.4591, total 337 s

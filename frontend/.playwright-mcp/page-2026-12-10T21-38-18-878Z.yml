@@ -1,0 +1,13 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - region "Map" [ref=f2e5]
+    - group [ref=f2e6]:
+      - generic "Toggle attribution" [ref=f2e7] [cursor=pointer]
+      - link "MapLibre" [ref=f2e9] [cursor=pointer]:
+        - /url: https://maplibre.org/
+  - banner [ref=f2e10]:
+    - link "StreetGrade" [ref=f2e12] [cursor=pointer]:
+      - /url: /
+    - search [ref=f2e13]:
+      - combobox "Search for a street by name" [ref=f2e14]
+  - generic [ref=f2e15]: Loading road data…

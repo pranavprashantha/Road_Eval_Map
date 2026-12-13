@@ -26,18 +26,10 @@ function widthByZoom(ratedAt11, ratedAt16, unratedAt11, unratedAt16) {
   ];
 }
 
-// Which roads to show: only visible classes, and rated roads must
-// have at least minConfidence. Unrated roads ignore the slider.
-export function buildFilter(visibleKeys, minConfidence) {
-  return [
-    "all",
-    ["in", CONDITION_OR_NONE, ["literal", visibleKeys]],
-    [
-      "any",
-      ["!", IS_RATED],
-      [">=", ["coalesce", ["get", "confidence"], 0], minConfidence],
-    ],
-  ];
+// Which roads to show: only the classes that are switched on in the legend.
+// (Confidence is shown in the details panel, not used to filter or fade roads.)
+export function buildFilter(visibleKeys) {
+  return ["in", CONDITION_OR_NONE, ["literal", visibleKeys]];
 }
 
 export const casingLayer = {
@@ -55,7 +47,7 @@ export const highlightLayer = {
   type: "line",
   layout: { "line-cap": "round", "line-join": "round" },
   paint: {
-    "line-color": "#1F2937",
+    "line-color": "#1E3A24",
     "line-width": widthByZoom(5, 12, 4, 9),
     "line-opacity": [
       "case",
@@ -73,11 +65,5 @@ export const roadsLayer = {
   paint: {
     "line-color": buildColorMatch(),
     "line-width": widthByZoom(1, 6, 0.6, 3.5),
-    // more confident = more solid; unknown confidence counts as low
-    "line-opacity": [
-      "interpolate", ["linear"], ["coalesce", ["get", "confidence"], 0],
-      0, 0.35,
-      1, 1,
-    ],
   },
 };

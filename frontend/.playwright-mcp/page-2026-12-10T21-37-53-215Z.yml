@@ -1,0 +1,68 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - region "Map" [ref=e11]
+    - generic:
+      - generic [ref=e12]:
+        - button "Zoom in" [ref=e13] [cursor=pointer]
+        - button "Zoom out" [ref=e15] [cursor=pointer]
+      - group [ref=e17]:
+        - generic "Toggle attribution" [ref=e18] [cursor=pointer]
+        - generic [ref=e19]:
+          - link "MapLibre" [ref=e20] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=e21] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=e22] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=e23] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "StreetGrade" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - generic "Ratings in this file are randomly generated placeholders" [ref=e25]: Sample data
+    - search [ref=e8]:
+      - combobox "Search for a street by name" [ref=e9]
+  - generic [ref=e26]:
+    - button "Road condition −" [expanded] [ref=e27] [cursor=pointer]:
+      - generic [ref=e28]: Road condition
+      - generic [ref=e29]: −
+    - generic [ref=e30]:
+      - list [ref=e31]:
+        - listitem [ref=e32]:
+          - button "Excellent 1,100" [pressed] [ref=e33] [cursor=pointer]:
+            - generic [ref=e35]: Excellent
+            - generic [ref=e36]: 1,100
+        - listitem [ref=e37]:
+          - button "Good 1,059" [pressed] [ref=e38] [cursor=pointer]:
+            - generic [ref=e40]: Good
+            - generic [ref=e41]: 1,059
+        - listitem [ref=e42]:
+          - button "Fair 1,083" [pressed] [ref=e43] [cursor=pointer]:
+            - generic [ref=e45]: Fair
+            - generic [ref=e46]: 1,083
+        - listitem [ref=e47]:
+          - button "Poor 1,003" [pressed] [ref=e48] [cursor=pointer]:
+            - generic [ref=e50]: Poor
+            - generic [ref=e51]: 1,003
+        - listitem [ref=e52]:
+          - button "Critical 1,069" [pressed] [ref=e53] [cursor=pointer]:
+            - generic [ref=e55]: Critical
+            - generic [ref=e56]: 1,069
+        - listitem [ref=e57]:
+          - button "No data 1,669" [pressed] [ref=e58] [cursor=pointer]:
+            - generic [ref=e60]: No data
+            - generic [ref=e61]: 1,669
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - text: "Min. confidence:"
+          - strong [ref=e64]: 0%
+        - 'slider "Min. confidence: 0%" [ref=e65]': "0"
+      - paragraph [ref=e66]: Click a class to show or hide it. Faded lines are less certain.
+  - alert [ref=e67]:
+    - paragraph [ref=e68]:
+      - strong [ref=e69]: We couldn't load the base map.
+    - paragraph [ref=e70]: Worker failed to load. Check that the worker URL is correct.
+    - button "Try again" [ref=e71] [cursor=pointer]

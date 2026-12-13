@@ -1,8 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import MapGL, { Source, Layer, NavigationControl } from "react-map-gl/maplibre";
+import { setWorkerUrl } from "maplibre-gl";
+import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./MapPage.css";
+
+// MapLibre looks for its worker file next to its own JS. Vite moves that JS
+// (into .vite/deps in dev, into assets/ in a build), so point at the worker directly.
+setWorkerUrl(maplibreWorkerUrl);
 
 import useSegments from "../map/useSegments.js";
 import { LEGEND_ITEMS, NO_DATA, getCondition } from "../map/conditions.js";
@@ -59,7 +65,6 @@ export default function MapPage() {
   const [firstSymbolId, setFirstSymbolId] = useState(undefined);
   const [hoverInfo, setHoverInfo] = useState(null);
   const [hiddenKeys, setHiddenKeys] = useState([]);
-  const [minConfidence, setMinConfidence] = useState(0);
   const [mapError, setMapError] = useState(null);
   // changing this key throws away the map and builds a new one (used by "Try again")
   const [mapKey, setMapKey] = useState(0);
@@ -107,8 +112,8 @@ export default function MapPage() {
         visibleKeys.push(item.key);
       }
     }
-    return buildFilter(visibleKeys, minConfidence);
-  }, [hiddenKeys, minConfidence]);
+    return buildFilter(visibleKeys);
+  }, [hiddenKeys]);
 
   const selectedFeature = selectedId ? featuresById[selectedId] : undefined;
 
@@ -207,10 +212,12 @@ export default function MapPage() {
     }
   }, [status, selectedId, featuresById, searchParams, setSearchParams]);
 
-  // Escape closes the side panel.
+  // Escape closes the side panel (but not while typing in the search box,
+  // where Escape just clears the text).
   useEffect(() => {
     function handleKey(e) {
-      if (e.key === "Escape") {
+      const typing = e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA";
+      if (e.key === "Escape" && !typing && searchParams.has("segment")) {
         const next = new URLSearchParams(searchParams);
         next.delete("segment");
         setSearchParams(next, { replace: true });
@@ -288,7 +295,8 @@ export default function MapPage() {
   const hoverCondition = hoverInfo ? getCondition(hoverInfo.condition) : null;
 
   return (
-    <div className="map-page">
+    // "has-selection" lets the CSS hide the legend on phones while the sheet is open
+    <div className={"map-page" + (selectedFeature ? " has-selection" : "")}>
       <MapGL
         key={mapKey}
         ref={mapRef}
@@ -303,7 +311,7 @@ export default function MapPage() {
         onMouseLeave={handleMouseLeave}
         onClick={handleClick}
       >
-        <NavigationControl position="top-left" showCompass={false} />
+        <NavigationControl position="top-right" showCompass={false} />
 
         {mapReady && data && (
           <Source id={SOURCE_ID} type="geojson" data={data} promoteId="segment_id">
@@ -331,13 +339,12 @@ export default function MapPage() {
           counts={counts}
           hiddenKeys={hiddenKeys}
           onToggle={toggleClass}
-          minConfidence={minConfidence}
-          onMinConfidenceChange={setMinConfidence}
         />
       )}
 
       {selectedFeature && (
-        <SegmentPanel feature={selectedFeature} onClose={() => selectSegment(null)} />
+        // keyed on the id so the panel starts fresh for each road
+        <SegmentPanel key={selectedId} feature={selectedFeature} onClose={() => selectSegment(null)} />
       )}
 
       {status === "loading" && (

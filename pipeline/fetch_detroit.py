@@ -7,37 +7,48 @@ It writes one small cache file per section to data/mapillary_cache_detroit/<sect
 - Only photos taken since 2021-01-01 are asked for (start_captured_at), to keep things small.
 - Only photos within 15 m of the section line are kept, with only the 6 fields we asked for.
 - Sections that already have a cache file are skipped, so it can be stopped and re-run.
+- Sections that failed are written to failed.json in the cache folder and skipped on the next
+  run, unless you pass --retry-failed.
+- Each section gets a time budget (segment_budget_s). Server errors (HTTP 5xx) are retried a
+  few times, but after max_server_errors of them in one section the section is marked failed.
 - Progress is written to the log every 25 sections.
 - No images are downloaded, only metadata.
 - The token is read from .env and only sent in the Authorization header. It is never printed.
 
 Run detached:
-  nohup setsid venv/bin/python fetch_detroit.py > /dev/null 2>&1 &
+  nohup setsid venv/bin/python pipeline/fetch_detroit.py > /dev/null 2>&1 &
+  (add --retry-failed to try the failed sections again)
 """
 import os
 import sys
 import json
 import math
 import time
+import argparse
+from pathlib import Path
 from datetime import datetime
 
 import requests
 import pandas as pd
 from dotenv import load_dotenv
 
-project_dir = "/home/pravnav/Projects/Road_Eval_Map"
+project_dir = str(Path(__file__).resolve().parent.parent)
 data_dir = os.path.join(project_dir, "data", "detroit")
 cache_dir = os.path.join(project_dir, "data", "mapillary_cache_detroit")
-log_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "fetch_detroit.log")
+log_path = os.path.join(project_dir, "pipeline", "logs", "fetch_detroit.log")
 os.makedirs(os.path.dirname(log_path), exist_ok=True)
 
 mapillary_url = "https://graph.mapillary.com/images"
-mapillary_fields = "id,captured_at,computed_geometry,geometry,compass_angle,is_pano"
-keep_fields = ["id", "captured_at", "computed_geometry", "geometry", "compass_angle", "is_pano"]
+mapillary_fields = "id,captured_at,computed_geometry,geometry,compass_angle,computed_compass_angle,is_pano"
+keep_fields = ["id", "captured_at", "computed_geometry", "geometry", "compass_angle",
+               "computed_compass_angle", "is_pano"]
 mapillary_limit = 2000
 start_captured_at = "2021-01-01T00:00:00Z"
 request_timeout = (10, 60)  # 10 s to connect, 60 s to read
 log_every = 25
+max_tries = 3            # tries per request (network errors, 429, 5xx)
+max_server_errors = 6    # HTTP 5xx answers in one section before we give up on it
+segment_budget_s = 300   # time budget per section (seconds)
 
 meters_per_deg_lat = 111320.0
 pad_m = 20
@@ -153,8 +164,9 @@ def split_bbox(bbox, n=None):
 
 # ---------- Mapillary ----------
 
-def mapillary_search(bbox, token):
-    """Return (list of images, error text). error text is None if it worked."""
+def mapillary_search(bbox, token, budget):
+    """Return (list of images, error text). error text is None if it worked.
+    budget is a dict with the section's deadline and its count of server errors."""
     global api_calls, last_call_time
     params = {
         "fields": mapillary_fields,
@@ -164,7 +176,11 @@ def mapillary_search(bbox, token):
     }
     auth = {"Authorization": "OAuth " + token}
     error = None
-    for attempt in range(1, 6):
+    for attempt in range(1, max_tries + 1):
+        if time.time() > budget["deadline"]:
+            return [], "time budget used up"
+        if budget["server_errors"] >= max_server_errors:
+            return [], "too many server errors"
         # at most 5 requests per second
         wait = 0.2 - (time.time() - last_call_time)
         if wait > 0:
@@ -189,18 +205,20 @@ def mapillary_search(bbox, token):
         if status in (401, 403):
             return [], "auth"
         error = "HTTP " + str(status)
+        if status >= 500:
+            budget["server_errors"] += 1
         if status == 429 or status >= 500:
-            time.sleep(2 ** attempt)  # 2, 4, 8, 16, 32 s
+            time.sleep(2 ** attempt)  # 2, 4, 8 s
             continue
         break  # other errors (like 400) won't get better by retrying
     return [], error
 
 
-def search_box(box, depth, token, counts):
+def search_box(box, depth, token, counts, budget):
     """Search one box. If it comes back full (2000), flag it, split it in 4 and search those
     (up to depth 2). Returns (images, error, truncated)."""
     global full_requests
-    images, error = mapillary_search(box, token)
+    images, error = mapillary_search(box, token, budget)
     counts["requests"] += 1
     if error is not None:
         return [], error, False
@@ -213,7 +231,7 @@ def search_box(box, depth, token, counts):
     all_images = []
     truncated = False
     for small_box in split_bbox(box, 2):
-        small_images, error, small_truncated = search_box(small_box, depth + 1, token, counts)
+        small_images, error, small_truncated = search_box(small_box, depth + 1, token, counts, budget)
         if error is not None:
             return [], error, False
         all_images.extend(small_images)
@@ -228,8 +246,9 @@ def fetch_one(seg_id, parts, cache_file, token):
     boxes = split_bbox(segment_bbox(parts))
     truncated = False
     counts = {"requests": 0, "full_requests": 0}
+    budget = {"deadline": time.time() + segment_budget_s, "server_errors": 0}
     for box in boxes:
-        images, error, box_truncated = search_box(box, 0, token, counts)
+        images, error, box_truncated = search_box(box, 0, token, counts, budget)
         if error is not None:
             return error
         if box_truncated:
@@ -262,7 +281,26 @@ def fetch_one(seg_id, parts, cache_file, token):
     return None
 
 
+def read_failed():
+    """section id -> error text, from failed.json in the cache folder (empty if there is none)."""
+    path = os.path.join(cache_dir, "failed.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path) as f:
+        return json.load(f)
+
+
+def write_failed(failed):
+    with open(os.path.join(cache_dir, "failed.json"), "w") as f:
+        json.dump(failed, f, indent=1)
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--retry-failed", action="store_true",
+                        help="try the sections listed in failed.json again")
+    args = parser.parse_args()
+
     load_dotenv(os.path.join(project_dir, ".env"))
     token = os.environ.get("MAPILLARY_TOKEN", "").strip()
     if not token:
@@ -286,17 +324,23 @@ def main():
                 seg_ids.append(seg_id)
 
     os.makedirs(cache_dir, exist_ok=True)
+    old_failed = read_failed()
+    failed = {}  # failed in this run (or skipped because they failed before)
     total = len(seg_ids)
     cached = 0
     fetched = 0
-    failed = []
+    skipped_failed = 0
     no_line = 0
-    log(f"Detroit: starting, {total} sampled sections (both samples)")
+    log(f"Detroit: starting, {total} sampled sections (both samples), {len(old_failed)} failed before "
+        f"({'trying them again' if args.retry_failed else 'skipping them, use --retry-failed to try again'})")
 
     for n, seg_id in enumerate(seg_ids, start=1):
         cache_file = os.path.join(cache_dir, f"{seg_id}.json")
         if os.path.exists(cache_file):
             cached += 1
+        elif seg_id in old_failed and not args.retry_failed:
+            skipped_failed += 1
+            failed[seg_id] = old_failed[seg_id]
         else:
             parts = line_parts(geoms.get(seg_id))
             if len(parts) == 0:
@@ -305,34 +349,24 @@ def main():
                 error = fetch_one(seg_id, parts, cache_file, token)
                 if error == "auth":
                     log("Mapillary rejected the token (401/403). Stopping.")
+                    write_failed(failed)
                     return
                 if error is not None:
-                    failed.append(seg_id)
+                    failed[seg_id] = error
                     api_errors.append((seg_id, error))
                     log(f"section {seg_id} failed: {error}")
+                    write_failed(failed)
                 else:
                     fetched += 1
         if n % log_every == 0 or n == total:
             log(f"{n}/{total} done (already cached {cached}, fetched {fetched}, "
-                f"failed {len(failed)}, no line {no_line}), API calls so far {api_calls}, "
+                f"failed {len(failed) - skipped_failed}, skipped as failed before {skipped_failed}, "
+                f"no line {no_line}), API calls so far {api_calls}, "
                 f"full (2000) responses so far {full_requests}")
 
-    # one more try for the ones that failed
-    if failed:
-        log(f"retrying {len(failed)} failed sections once")
-        time.sleep(30)
-        still_failed = 0
-        for seg_id in failed:
-            cache_file = os.path.join(cache_dir, f"{seg_id}.json")
-            error = fetch_one(seg_id, line_parts(geoms.get(seg_id)), cache_file, token)
-            if error is None:
-                fetched += 1
-            else:
-                still_failed += 1
-                api_errors.append((seg_id, "retry: " + error))
-        log(f"after retry, still failed {still_failed}")
-
-    log(f"ALL DONE. already cached {cached}, fetched now {fetched}, no line {no_line}. "
+    write_failed(failed)
+    log(f"ALL DONE. already cached {cached}, fetched now {fetched}, no line {no_line}, "
+        f"failed {len(failed)} (listed in failed.json). "
         f"API calls this run: {api_calls}, full (2000) responses: {full_requests}, "
         f"errors logged: {len(api_errors)}")
     for seg_id, error in api_errors:

@@ -1,0 +1,74 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - region "Map" [ref=f1e5]
+    - generic:
+      - generic [ref=f1e16]:
+        - button "Zoom in" [ref=f1e17] [cursor=pointer]
+        - button "Zoom out" [ref=f1e19] [cursor=pointer]
+      - group [ref=f1e6]:
+        - generic "Toggle attribution" [ref=f1e7] [cursor=pointer]
+        - generic [ref=f1e8]:
+          - link "MapLibre" [ref=f1e21] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=f1e22] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=f1e23] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=f1e24] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+  - banner [ref=f1e10]:
+    - generic [ref=f1e11]:
+      - link "StreetGrade" [ref=f1e12] [cursor=pointer]:
+        - /url: /
+      - generic "Ratings in this file are randomly generated placeholders" [ref=f1e26]: Sample data
+    - search [ref=f1e13]:
+      - combobox "Search for a street by name" [ref=f1e14]
+  - complementary "Road segment details" [ref=f1e83]:
+    - button "Expand details" [ref=f1e133] [cursor=pointer]
+    - generic [ref=f1e84]:
+      - heading "Motorway link" [level=2] [ref=f1e85]
+      - button "Close details" [ref=f1e86] [cursor=pointer]
+    - paragraph [ref=f1e90]: 13 m · No street name
+    - generic [ref=f1e91]:
+      - paragraph [ref=f1e92]:
+        - generic [ref=f1e93]: "22"
+        - generic [ref=f1e94]: /100
+      - paragraph [ref=f1e95]: Poor
+    - generic [ref=f1e97]:
+      - generic [ref=f1e98]:
+        - term [ref=f1e99]: Confidence
+        - definition [ref=f1e100]: 74%
+      - generic [ref=f1e101]:
+        - term [ref=f1e102]: Photos
+        - definition [ref=f1e103]: "5"
+    - generic [ref=f1e104]:
+      - heading "Street photos 5" [level=3] [ref=f1e105]
+      - generic [ref=f1e106]:
+        - figure "Poor 2025-01-05" [ref=f1e107]:
+          - img "Street photo 1" [ref=f1e108]
+          - generic [ref=f1e109]:
+            - text: Poor
+            - generic [ref=f1e111]: 2025-01-05
+        - figure "Poor 2025-12-06" [ref=f1e112]:
+          - img "Street photo 2" [ref=f1e113]
+          - generic [ref=f1e114]:
+            - text: Poor
+            - generic [ref=f1e116]: 2025-12-06
+        - figure "Good 2025-02-24" [ref=f1e117]:
+          - img "Street photo 3" [ref=f1e118]
+          - generic [ref=f1e119]:
+            - text: Good
+            - generic [ref=f1e121]: 2025-02-24
+        - figure "Poor 2025-05-25" [ref=f1e122]:
+          - img "Street photo 4" [ref=f1e123]
+          - generic [ref=f1e124]:
+            - text: Poor
+            - generic [ref=f1e126]: 2025-05-25
+        - figure "Poor 2025-04-15" [ref=f1e127]:
+          - img "Street photo 5" [ref=f1e128]
+          - generic [ref=f1e129]:
+            - text: Poor
+            - generic [ref=f1e131]: 2025-04-15
+    - paragraph [ref=f1e132]: seg_15374220_0

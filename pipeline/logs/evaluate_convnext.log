@@ -1,0 +1,3 @@
+finetune_convnext val:     photo bal_acc 0.414 f1 0.398 | road bal_acc 0.457 f1 0.444 (n_roads 141)
+finetune_convnext Detroit: photo bal_acc 0.369 f1 0.276 | road bal_acc 0.353 f1 0.233 (n_roads 712) CI {'photo': [0.3546, 0.3824], 'road': [0.3374, 0.3694]}
+Detroit good/bad AUC photo 0.6252 road 0.653

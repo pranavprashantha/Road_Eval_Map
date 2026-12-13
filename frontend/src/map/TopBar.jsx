@@ -47,14 +47,15 @@ export default function TopBar({ roadNames, isSample, onPickRoad }) {
       <div className="topbar-brand">
         <Link to="/" className="brand-link">StreetGrade</Link>
         {isSample && (
-          <span className="sample-badge" title="Ratings in this file are randomly generated placeholders">
+          <span className="sample-note" title="Ratings in this file are randomly generated placeholders">
+            <span className="sample-dot" aria-hidden="true"></span>
             Sample data
           </span>
         )}
       </div>
 
       <form className="topbar-search" onSubmit={handleSubmit} role="search">
-        <Search size={18} className="search-icon" aria-hidden="true" />
+        <Search size={16} className="search-icon" aria-hidden="true" />
         <input
           type="search"
           list="road-names"

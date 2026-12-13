@@ -1,0 +1,12 @@
+train 3049 photos / 565 roads, val 761 photos / 141 roads
+trainable: body 27.8 M, head 2307
+{"epoch": 1, "train_loss": 1.0972, "val_bal_acc": 0.379, "val_road_bal_acc": 0.3634, "val_pano_bal_acc": 0.3334, "val_flat_bal_acc": 0.3944, "seconds": 34}
+{"epoch": 2, "train_loss": 1.0316, "val_bal_acc": 0.3973, "val_road_bal_acc": 0.3689, "val_pano_bal_acc": 0.3717, "val_flat_bal_acc": 0.3853, "seconds": 16}
+{"epoch": 3, "train_loss": 0.9404, "val_bal_acc": 0.4043, "val_road_bal_acc": 0.4548, "val_pano_bal_acc": 0.3874, "val_flat_bal_acc": 0.4039, "seconds": 16}
+{"epoch": 4, "train_loss": 0.8675, "val_bal_acc": 0.4025, "val_road_bal_acc": 0.4354, "val_pano_bal_acc": 0.3669, "val_flat_bal_acc": 0.4107, "seconds": 16}
+{"epoch": 5, "train_loss": 0.7841, "val_bal_acc": 0.3965, "val_road_bal_acc": 0.43, "val_pano_bal_acc": 0.377, "val_flat_bal_acc": 0.4071, "seconds": 16}
+{"epoch": 6, "train_loss": 0.7299, "val_bal_acc": 0.4021, "val_road_bal_acc": 0.4567, "val_pano_bal_acc": 0.4027, "val_flat_bal_acc": 0.3948, "seconds": 16}
+{"epoch": 7, "train_loss": 0.672, "val_bal_acc": 0.3948, "val_road_bal_acc": 0.4307, "val_pano_bal_acc": 0.3834, "val_flat_bal_acc": 0.4035, "seconds": 16}
+{"epoch": 8, "train_loss": 0.6234, "val_bal_acc": 0.3826, "val_road_bal_acc": 0.447, "val_pano_bal_acc": 0.3884, "val_flat_bal_acc": 0.3792, "seconds": 16}
+early stop
+best val bal acc 0.4043, total 145 s

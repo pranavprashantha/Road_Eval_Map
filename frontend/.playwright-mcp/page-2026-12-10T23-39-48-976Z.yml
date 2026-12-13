@@ -1,0 +1,78 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - region "Map" [ref=e5]
+    - generic:
+      - generic [ref=e16]:
+        - button "Zoom in" [ref=e17] [cursor=pointer]
+        - button "Zoom out" [ref=e19] [cursor=pointer]
+      - group [ref=e6]:
+        - generic "Toggle attribution" [ref=e7] [cursor=pointer]
+        - generic [ref=e8]:
+          - link "MapLibre" [ref=e21] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=e22] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=e23] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=e24] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+  - banner [ref=e10]:
+    - generic [ref=e11]:
+      - link "StreetGrade" [ref=e12] [cursor=pointer]:
+        - /url: /
+      - generic "Ratings in this file are randomly generated placeholders" [ref=e26]: Sample data
+    - search [ref=e13]:
+      - combobox "Search for a street by name" [ref=e14]
+  - button "Road condition +" [ref=e28] [cursor=pointer]:
+    - generic [ref=e29]: Road condition
+    - generic [ref=e30]: +
+  - complementary "Road segment details" [ref=e31]:
+    - generic [ref=e32]:
+      - heading "Unnamed road" [level=2] [ref=e33]
+      - button "Close details" [ref=e34] [cursor=pointer]
+    - generic [ref=e38]: Poor
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - term [ref=e41]: Score
+        - definition [ref=e42]: 22 / 100
+      - generic [ref=e43]:
+        - term [ref=e44]: Confidence
+        - definition [ref=e45]: 74%
+      - generic [ref=e46]:
+        - term [ref=e47]: Photos
+        - definition [ref=e48]: "5"
+      - generic [ref=e49]:
+        - term [ref=e50]: Length
+        - definition [ref=e51]: 13 m
+      - generic [ref=e52]:
+        - term [ref=e53]: Road type
+        - definition [ref=e54]: Motorway link
+    - generic [ref=e55]:
+      - figure "Poor 2025-01-05" [ref=e56]:
+        - img "Street photo 1" [ref=e57]
+        - generic [ref=e58]:
+          - text: Poor
+          - generic [ref=e60]: 2025-01-05
+      - figure "Poor 2025-12-06" [ref=e61]:
+        - img "Street photo 2" [ref=e62]
+        - generic [ref=e63]:
+          - text: Poor
+          - generic [ref=e65]: 2025-12-06
+      - figure "Good 2025-02-24" [ref=e66]:
+        - img "Street photo 3" [ref=e67]
+        - generic [ref=e68]:
+          - text: Good
+          - generic [ref=e70]: 2025-02-24
+      - figure "Poor 2025-05-25" [ref=e71]:
+        - img "Street photo 4" [ref=e72]
+        - generic [ref=e73]:
+          - text: Poor
+          - generic [ref=e75]: 2025-05-25
+      - figure "Poor 2025-04-15" [ref=e76]:
+        - img "Street photo 5" [ref=e77]
+        - generic [ref=e78]:
+          - text: Poor
+          - generic [ref=e80]: 2025-04-15
+    - paragraph [ref=e81]: seg_15374220_0

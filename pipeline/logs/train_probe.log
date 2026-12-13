@@ -1,0 +1,20 @@
+train 3810 photos / 706 roads, test 3906 photos / 712 roads
+train per class: [1739 1254  817]  test per class: [1294 1187 1425]
+majority baseline Detroit: photo bal_acc 0.333 f1 0.166 | road bal_acc 0.333 f1 0.161 (n_roads 712)
+prior baseline Detroit:    photo bal_acc 0.332 f1 0.322 | road bal_acc 0.347 f1 0.305 (n_roads 712)
+  lr 0.0003: photo 0.4223 (+-0.0227) road 0.4160
+  lr 0.001: photo 0.4284 (+-0.0245) road 0.4281
+  lr 0.003: photo 0.4235 (+-0.0280) road 0.4387
+  lr 0.01: photo 0.4178 (+-0.0368) road 0.4443
+  lr 0.03: photo 0.4050 (+-0.0309) road 0.4332
+  lr 0.1: photo 0.4015 (+-0.0337) road 0.4094
+  picked 0.001
+probe_lr val:     photo bal_acc 0.428 f1 0.421 | road bal_acc 0.428 f1 0.423 (n_roads 706)
+probe_lr Detroit: photo bal_acc 0.361 f1 0.241 | road bal_acc 0.353 f1 0.233 (n_roads 712) CI {'photo': [0.3482, 0.3748], 'road': [0.336, 0.3701]}
+  mlp 0.1: photo 0.4235 (+-0.0362) road 0.4374
+  mlp 1.0: photo 0.4278 (+-0.0327) road 0.4243
+  mlp 3.0: photo 0.4220 (+-0.0191) road 0.4311
+  mlp 10.0: photo 0.4227 (+-0.0304) road 0.4236
+  picked 1.0
+probe_mlp val:     photo bal_acc 0.428 f1 0.428 | road bal_acc 0.424 f1 0.425 (n_roads 706)
+probe_mlp Detroit: photo bal_acc 0.364 f1 0.273 | road bal_acc 0.343 f1 0.221 (n_roads 712) CI {'photo': [0.3502, 0.3779], 'road': [0.3258, 0.3602]}

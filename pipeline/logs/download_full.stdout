@@ -1,0 +1,415 @@
+2026-12-11 09:28:36  Mapillary token: found. Starting (pid 6527, trial=False)
+2026-12-11 09:28:36  Crop settings: {'pitch': -10, 'fov': 70, 'pano_top': 0.3, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-11 09:28:36  NYC: 25338 photo rows with a label; dropped: before 2018 506, near a segment end 13276, label conflict 0, minor class of a segment 497; 0 photos were in several segments (kept the closest); usable 11059
+2026-12-11 09:28:36  NYC: 11059 candidate photos
+2026-12-11 09:28:36    NYC good: picked 498 photos (72 panos) from 104 segments (of 115 with photos)
+2026-12-11 09:28:36    NYC medium: picked 490 photos (46 panos) from 85 segments (of 98 with photos)
+2026-12-11 09:28:36    NYC bad: picked 308 photos (28 panos) from 51 segments (of 57 with photos)
+2026-12-11 09:28:37  SF: 289697 photo rows with a label; dropped: before 2018 1940, near a segment end 137228, label conflict 931, minor class of a segment 11328; 1467 photos were in several segments (kept the closest); usable 136801
+2026-12-11 09:28:38  SF: 136801 candidate photos
+2026-12-11 09:28:38    SF good: picked 1510 photos (685 panos) from 250 segments (of 258 with photos)
+2026-12-11 09:28:38    SF medium: picked 1038 photos (555 panos) from 160 segments (of 163 with photos)
+2026-12-11 09:28:38    SF bad: picked 628 photos (249 panos) from 105 segments (of 107 with photos)
+2026-12-11 09:28:45  Detroit: 149404 photo rows with a label; dropped: before 2018 0, near a segment end 71559, label conflict 56, minor class of a segment 0; 66 photos were in several segments (kept the closest); usable 77723
+2026-12-11 09:28:46  Detroit: 77723 candidate photos
+2026-12-11 09:28:46    Detroit good: picked 1463 photos (1461 panos) from 230 segments (of 230 with photos)
+2026-12-11 09:28:46    Detroit medium: picked 1346 photos (1345 panos) from 242 segments (of 242 with photos)
+2026-12-11 09:28:46    Detroit bad: picked 1574 photos (1571 panos) from 255 segments (of 255 with photos)
+2026-12-11 09:28:46  Selection saved: 8855 photos
+2026-12-11 09:28:46  Already done: 0, to do: 8855
+2026-12-11 09:28:47  Batch link test: 3 of 3 ids came back with links
+2026-12-11 09:29:08  skip 294394102401486 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:26  Progress: 50/8855 tried, 49 saved, 2 API calls, 49 downloads, 8.6 MB
+2026-12-11 09:29:27  skip 1821971977970872 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:27  skip 2967186546894009 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:28  skip 456766822287609 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:31  skip 25059027427064925 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:39  skip 749457792430196 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:46  skip 1100174931747669 (NYC good): does not face the road (computed compass)
+2026-12-11 09:29:58  Progress: 100/8855 tried, 93 saved, 3 API calls, 93 downloads, 14.5 MB
+2026-12-11 09:30:43  Progress: 150/8855 tried, 143 saved, 4 API calls, 143 downloads, 20.1 MB
+2026-12-11 09:30:57  skip 470388060709002 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 177571950823779 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 158639909601442 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 256874836174268 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 155367063213516 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 2992429801036099 (NYC good): does not face the road (computed compass)
+2026-12-11 09:30:57  skip 248939940350655 (NYC good): does not face the road (computed compass)
+2026-12-11 09:31:13  Progress: 200/8855 tried, 186 saved, 5 API calls, 186 downloads, 25.5 MB
+2026-12-11 09:31:26  skip 914869826028949 (NYC good): does not face the road (computed compass)
+2026-12-11 09:31:46  Progress: 250/8855 tried, 235 saved, 6 API calls, 235 downloads, 30.7 MB
+2026-12-11 09:32:18  skip 458554945240628 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 853195718738648 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 260752559070056 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 929862807857101 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 784074549141310 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 654508348730327 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:18  skip 1094949917661756 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:19  skip 306277757793680 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:19  skip 951882315566283 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:19  Progress: 300/8855 tried, 276 saved, 7 API calls, 276 downloads, 36.7 MB
+2026-12-11 09:32:20  skip 943720153061377 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 168945411813571 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 136990795131490 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 2894348617479596 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 308070214313963 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 513488843171703 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 204831904818724 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 519301215941789 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 826965324866455 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 994750701263429 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 487277362551037 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 927846971119755 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 483904612830597 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:20  skip 1105640699944965 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:21  skip 2970831136486485 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:21  skip 823235634971076 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:26  skip 537215043942558 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:42  skip 498294988274419 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:43  skip 282363570247316 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:44  Progress: 350/8855 tried, 307 saved, 8 API calls, 307 downloads, 41.5 MB
+2026-12-11 09:32:49  skip 156543319655620 (NYC good): does not face the road (computed compass)
+2026-12-11 09:32:49  skip 462080658431443 (NYC good): does not face the road (computed compass)
+2026-12-11 09:33:20  Progress: 400/8855 tried, 355 saved, 9 API calls, 355 downloads, 47.8 MB
+2026-12-11 09:33:53  skip 488765035807237 (NYC good): does not face the road (computed compass)
+2026-12-11 09:33:57  Progress: 450/8855 tried, 404 saved, 10 API calls, 404 downloads, 54.4 MB
+2026-12-11 09:34:02  skip 254042919811072 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:02  skip 817938035788542 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:02  skip 5493638507373658 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:08  skip 918483758934791 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:14  skip 214100487005886 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:15  skip 462556188377756 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:16  skip 180226350657261 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:16  skip 4701487459878189 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:16  skip 548262342857237 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:16  skip 171622741563048 (NYC good): does not face the road (computed compass)
+2026-12-11 09:34:25  skip 221678546142026 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:34:25  skip 142293591221481 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:34:25  Progress: 500/8855 tried, 442 saved, 11 API calls, 442 downloads, 58.7 MB
+2026-12-11 09:34:26  skip 189034816426764 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:34:26  skip 1472686203079866 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:34:57  Progress: 550/8855 tried, 490 saved, 12 API calls, 490 downloads, 64.8 MB
+2026-12-11 09:35:05  skip 237419304843403 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:35:05  skip 788663861785472 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:35:31  Progress: 600/8855 tried, 538 saved, 13 API calls, 538 downloads, 70.7 MB
+2026-12-11 09:35:33  skip 289522564087692 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:35:36  skip 759285228115075 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:06  Progress: 650/8855 tried, 586 saved, 14 API calls, 586 downloads, 77.9 MB
+2026-12-11 09:36:10  skip 582220012725344 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:19  skip 1193964938952429 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:21  skip 466039591126978 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:38  skip 998368644033819 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:39  Progress: 700/8855 tried, 632 saved, 15 API calls, 632 downloads, 83.2 MB
+2026-12-11 09:36:45  skip 483753343041044 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:56  skip 3674671979423668 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:56  skip 278785097260679 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:36:56  skip 1224860325204524 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:37:03  skip 1225187695433161 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:37:15  Progress: 750/8855 tried, 677 saved, 16 API calls, 677 downloads, 89.9 MB
+2026-12-11 09:37:22  skip 785252345511124 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:37:25  skip 618004725749426 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:37:55  Progress: 800/8855 tried, 725 saved, 17 API calls, 725 downloads, 97.7 MB
+2026-12-11 09:38:05  skip 477783556827446 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:38:06  skip 221728349471217 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:38:13  skip 258197616054375 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:38:30  Progress: 850/8855 tried, 772 saved, 18 API calls, 772 downloads, 104.2 MB
+2026-12-11 09:38:57  Progress: 900/8855 tried, 822 saved, 19 API calls, 822 downloads, 109.1 MB
+2026-12-11 09:39:08  skip 978022939608680 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:39:15  skip 510662718499418 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:39:32  Progress: 950/8855 tried, 870 saved, 20 API calls, 870 downloads, 114.5 MB
+2026-12-11 09:39:47  skip 1199570373828929 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:39:48  skip 498187784863712 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:39:48  skip 1218376265261699 (NYC medium): does not face the road (computed compass)
+2026-12-11 09:40:06  Progress: 1000/8855 tried, 917 saved, 21 API calls, 917 downloads, 120.4 MB
+2026-12-11 09:40:16  skip 421535890468911 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:16  skip 1488141589202889 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:16  skip 1295139532315079 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:16  skip 4002796429975210 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:16  skip 621423667438993 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:16  skip 1101735112167646 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:40:39  Progress: 1050/8855 tried, 961 saved, 22 API calls, 961 downloads, 126.8 MB
+2026-12-11 09:40:53  skip 336382281247314 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:01  skip 933072153927662 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:09  Progress: 1100/8855 tried, 1009 saved, 23 API calls, 1009 downloads, 132.4 MB
+2026-12-11 09:41:29  skip 937681987056616 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:29  skip 489806839009793 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:29  skip 296470662117319 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:29  skip 294659845629066 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:30  skip 405195763812349 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:36  skip 256759056231478 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:41:39  Progress: 1150/8855 tried, 1053 saved, 24 API calls, 1053 downloads, 137.6 MB
+2026-12-11 09:42:18  Progress: 1200/8855 tried, 1103 saved, 25 API calls, 1103 downloads, 144.7 MB
+2026-12-11 09:42:21  skip 136093725207654 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:42:28  skip 535903627780619 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:42:34  skip 3991903327593222 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:42:55  Progress: 1250/8855 tried, 1150 saved, 26 API calls, 1150 downloads, 151.4 MB
+2026-12-11 09:42:59  skip 1224086306139403 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:43:00  skip 821086657102034 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:43:04  skip 157829599682398 (NYC bad): does not face the road (computed compass)
+2026-12-11 09:43:31  Progress: 1300/8855 tried, 1197 saved, 27 API calls, 1197 downloads, 158.1 MB
+2026-12-11 09:43:34  skip 269667245098605 (SF good): does not face the road (computed compass)
+2026-12-11 09:44:07  Progress: 1350/8855 tried, 1246 saved, 28 API calls, 1246 downloads, 162.6 MB
+2026-12-11 09:44:54  Progress: 1400/8855 tried, 1296 saved, 29 API calls, 1296 downloads, 168.5 MB
+2026-12-11 09:45:35  Progress: 1450/8855 tried, 1346 saved, 30 API calls, 1346 downloads, 174.6 MB
+2026-12-11 09:45:41  skip 2982757082006018 (SF good): does not face the road (computed compass)
+2026-12-11 09:46:13  Progress: 1500/8855 tried, 1395 saved, 31 API calls, 1395 downloads, 179.1 MB
+2026-12-11 09:46:51  Progress: 1550/8855 tried, 1445 saved, 32 API calls, 1445 downloads, 184.7 MB
+2026-12-11 09:47:23  Progress: 1600/8855 tried, 1495 saved, 33 API calls, 1495 downloads, 189.5 MB
+2026-12-11 09:47:35  skip 1414582258906811 (SF good): does not face the road (computed compass)
+2026-12-11 09:47:57  Progress: 1650/8855 tried, 1544 saved, 34 API calls, 1544 downloads, 194.7 MB
+2026-12-11 09:48:43  Progress: 1700/8855 tried, 1594 saved, 35 API calls, 1594 downloads, 198.7 MB
+2026-12-11 09:49:17  skip 975409436740908 (SF good): does not face the road (computed compass)
+2026-12-11 09:49:21  Progress: 1750/8855 tried, 1643 saved, 36 API calls, 1643 downloads, 204.1 MB
+2026-12-11 09:49:58  Progress: 1800/8855 tried, 1693 saved, 37 API calls, 1693 downloads, 209.2 MB
+2026-12-11 09:50:39  Progress: 1850/8855 tried, 1743 saved, 38 API calls, 1743 downloads, 214.0 MB
+2026-12-11 09:50:56  skip 1149014719658905 (SF good): does not face the road (computed compass)
+2026-12-11 09:51:03  skip 909065709887018 (SF good): does not face the road (computed compass)
+2026-12-11 09:51:16  Progress: 1900/8855 tried, 1791 saved, 39 API calls, 1791 downloads, 219.8 MB
+2026-12-11 09:51:20  skip 1358809941703473 (SF good): does not face the road (computed compass)
+2026-12-11 09:51:51  Progress: 1950/8855 tried, 1840 saved, 40 API calls, 1840 downloads, 225.2 MB
+2026-12-11 09:52:15  skip 2124723067860041 (SF good): does not face the road (computed compass)
+2026-12-11 09:52:30  Progress: 2000/8855 tried, 1889 saved, 41 API calls, 1889 downloads, 230.9 MB
+2026-12-11 09:52:50  skip 533106217879414 (SF good): does not face the road (computed compass)
+2026-12-11 09:53:10  Progress: 2050/8855 tried, 1938 saved, 42 API calls, 1938 downloads, 235.1 MB
+2026-12-11 09:53:42  skip 162418613205872 (SF good): does not face the road (computed compass)
+2026-12-11 09:53:51  Progress: 2100/8855 tried, 1987 saved, 43 API calls, 1987 downloads, 240.9 MB
+2026-12-11 09:54:32  Progress: 2150/8855 tried, 2037 saved, 44 API calls, 2037 downloads, 247.0 MB
+2026-12-11 09:54:39  skip 292805229058949 (SF good): does not face the road (computed compass)
+2026-12-11 09:55:15  Progress: 2200/8855 tried, 2086 saved, 45 API calls, 2086 downloads, 253.5 MB
+2026-12-11 09:55:34  skip 960661166467810 (SF good): does not face the road (computed compass)
+2026-12-11 09:55:34  skip 1110392994694709 (SF good): does not face the road (computed compass)
+2026-12-11 09:55:50  Progress: 2250/8855 tried, 2134 saved, 46 API calls, 2134 downloads, 257.8 MB
+2026-12-11 09:56:04  skip 405739464348970 (SF good): does not face the road (computed compass)
+2026-12-11 09:56:30  Progress: 2300/8855 tried, 2183 saved, 47 API calls, 2183 downloads, 262.6 MB
+2026-12-11 09:56:39  skip 1416324872067675 (SF good): does not face the road (computed compass)
+2026-12-11 09:57:08  Progress: 2350/8855 tried, 2232 saved, 48 API calls, 2232 downloads, 268.5 MB
+2026-12-11 09:57:20  skip 9857233171006425 (SF good): does not face the road (computed compass)
+2026-12-11 09:57:20  skip 1159709022351332 (SF good): does not face the road (computed compass)
+2026-12-11 09:57:20  skip 1005152614995262 (SF good): does not face the road (computed compass)
+2026-12-11 09:57:46  Progress: 2400/8855 tried, 2279 saved, 49 API calls, 2279 downloads, 273.3 MB
+2026-12-11 09:57:51  skip 127455836626299 (SF good): does not face the road (computed compass)
+2026-12-11 09:58:24  Progress: 2450/8855 tried, 2328 saved, 50 API calls, 2328 downloads, 280.5 MB
+2026-12-11 09:59:07  Progress: 2500/8855 tried, 2378 saved, 51 API calls, 2378 downloads, 286.0 MB
+2026-12-11 09:59:40  skip 993171251784117 (SF good): does not face the road (computed compass)
+2026-12-11 09:59:44  skip 863786672121015 (SF good): no thumb url
+2026-12-11 09:59:46  Progress: 2550/8855 tried, 2426 saved, 52 API calls, 2426 downloads, 292.2 MB
+2026-12-11 10:00:27  Progress: 2600/8855 tried, 2476 saved, 53 API calls, 2476 downloads, 297.6 MB
+2026-12-11 10:01:01  Progress: 2650/8855 tried, 2526 saved, 54 API calls, 2526 downloads, 303.0 MB
+2026-12-11 10:01:42  Progress: 2700/8855 tried, 2576 saved, 55 API calls, 2576 downloads, 308.2 MB
+2026-12-11 10:02:00  skip 466640001707895 (SF good): does not face the road (computed compass)
+2026-12-11 10:02:21  Progress: 2750/8855 tried, 2625 saved, 56 API calls, 2625 downloads, 313.1 MB
+2026-12-11 10:02:31  skip 2461893757277134 (SF good): does not face the road (computed compass)
+2026-12-11 10:02:49  skip 1675982947138520 (SF good): does not face the road (computed compass)
+2026-12-11 10:03:00  Progress: 2800/8855 tried, 2673 saved, 57 API calls, 2673 downloads, 317.5 MB
+2026-12-11 10:03:26  skip 481705370644068 (SF medium): does not face the road (computed compass)
+2026-12-11 10:03:42  Progress: 2850/8855 tried, 2722 saved, 58 API calls, 2722 downloads, 323.9 MB
+2026-12-11 10:04:19  Progress: 2900/8855 tried, 2772 saved, 59 API calls, 2772 downloads, 328.8 MB
+2026-12-11 10:04:55  Progress: 2950/8855 tried, 2822 saved, 60 API calls, 2822 downloads, 334.1 MB
+2026-12-11 10:05:06  skip 2054330418248699 (SF medium): no thumb url
+2026-12-11 10:05:21  skip 488410244140431 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:22  skip 1343827139985226 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:22  skip 561751123588861 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:28  Progress: 3000/8855 tried, 2868 saved, 61 API calls, 2868 downloads, 339.1 MB
+2026-12-11 10:05:40  skip 1101746007179776 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:43  skip 784758175513314 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:43  skip 652012030741019 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:46  skip 1174100657770144 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:46  skip 1571766726815703 (SF medium): does not face the road (computed compass)
+2026-12-11 10:05:47  skip 1346126163503635 (SF medium): does not face the road (computed compass)
+2026-12-11 10:06:04  Progress: 3050/8855 tried, 2912 saved, 62 API calls, 2912 downloads, 343.9 MB
+2026-12-11 10:06:44  Progress: 3100/8855 tried, 2962 saved, 63 API calls, 2962 downloads, 349.7 MB
+2026-12-11 10:07:21  skip 809329473556256 (SF medium): does not face the road (computed compass)
+2026-12-11 10:07:28  Progress: 3150/8855 tried, 3011 saved, 64 API calls, 3011 downloads, 354.8 MB
+2026-12-11 10:07:52  skip 541899503477021 (SF medium): does not face the road (computed compass)
+2026-12-11 10:08:08  Progress: 3200/8855 tried, 3060 saved, 65 API calls, 3060 downloads, 359.7 MB
+2026-12-11 10:08:48  Progress: 3250/8855 tried, 3110 saved, 66 API calls, 3110 downloads, 364.7 MB
+2026-12-11 10:09:26  Progress: 3300/8855 tried, 3160 saved, 67 API calls, 3160 downloads, 370.2 MB
+2026-12-11 10:09:35  skip 215072110339799 (SF medium): does not face the road (computed compass)
+2026-12-11 10:10:06  Progress: 3350/8855 tried, 3209 saved, 68 API calls, 3209 downloads, 374.7 MB
+2026-12-11 10:10:22  skip 1139523401472589 (SF medium): does not face the road (computed compass)
+2026-12-11 10:10:45  Progress: 3400/8855 tried, 3258 saved, 69 API calls, 3258 downloads, 379.2 MB
+2026-12-11 10:11:17  Progress: 3450/8855 tried, 3308 saved, 70 API calls, 3308 downloads, 384.4 MB
+2026-12-11 10:11:56  Progress: 3500/8855 tried, 3358 saved, 71 API calls, 3358 downloads, 388.5 MB
+2026-12-11 10:12:38  Progress: 3550/8855 tried, 3408 saved, 72 API calls, 3408 downloads, 394.6 MB
+2026-12-11 10:13:17  Progress: 3600/8855 tried, 3458 saved, 73 API calls, 3458 downloads, 399.8 MB
+2026-12-11 10:13:59  Progress: 3650/8855 tried, 3508 saved, 74 API calls, 3508 downloads, 405.2 MB
+2026-12-11 10:14:38  Progress: 3700/8855 tried, 3558 saved, 75 API calls, 3558 downloads, 411.3 MB
+2026-12-11 10:15:09  skip 551131122932805 (SF medium): does not face the road (computed compass)
+2026-12-11 10:15:20  Progress: 3750/8855 tried, 3607 saved, 76 API calls, 3607 downloads, 416.0 MB
+2026-12-11 10:15:39  skip 965342928818924 (SF medium): does not face the road (computed compass)
+2026-12-11 10:15:59  Progress: 3800/8855 tried, 3656 saved, 77 API calls, 3656 downloads, 421.6 MB
+2026-12-11 10:16:09  skip 1275810993492246 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:09  skip 954904150122220 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:09  skip 1318270592724296 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:11  skip 2012922462535741 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:11  skip 991759058985739 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:11  skip 594076840120370 (SF medium): does not face the road (computed compass)
+2026-12-11 10:16:37  Progress: 3850/8855 tried, 3700 saved, 78 API calls, 3700 downloads, 426.1 MB
+2026-12-11 10:17:15  Progress: 3900/8855 tried, 3750 saved, 79 API calls, 3750 downloads, 433.2 MB
+2026-12-11 10:17:22  skip 479359286612169 (SF bad): does not face the road (computed compass)
+2026-12-11 10:17:26  skip 1660890747434180 (SF bad): does not face the road (computed compass)
+2026-12-11 10:17:27  skip 2633300550306157 (SF bad): does not face the road (computed compass)
+2026-12-11 10:17:52  Progress: 3950/8855 tried, 3797 saved, 80 API calls, 3797 downloads, 439.6 MB
+2026-12-11 10:18:31  Progress: 4000/8855 tried, 3847 saved, 81 API calls, 3847 downloads, 445.7 MB
+2026-12-11 10:18:34  skip 555505399732761 (SF bad): does not face the road (computed compass)
+2026-12-11 10:19:06  Progress: 4050/8855 tried, 3896 saved, 82 API calls, 3896 downloads, 450.8 MB
+2026-12-11 10:19:47  Progress: 4100/8855 tried, 3946 saved, 83 API calls, 3946 downloads, 456.5 MB
+2026-12-11 10:20:27  Progress: 4150/8855 tried, 3996 saved, 84 API calls, 3996 downloads, 461.9 MB
+2026-12-11 10:20:56  skip 279914413868656 (SF bad): does not face the road (computed compass)
+2026-12-11 10:21:05  Progress: 4200/8855 tried, 4045 saved, 85 API calls, 4045 downloads, 466.7 MB
+2026-12-11 10:21:21  skip 715360046514489 (SF bad): does not face the road (computed compass)
+2026-12-11 10:21:28  skip 1208445286242275 (SF bad): does not face the road (computed compass)
+2026-12-11 10:21:41  Progress: 4250/8855 tried, 4093 saved, 86 API calls, 4093 downloads, 472.6 MB
+2026-12-11 10:22:20  Progress: 4300/8855 tried, 4143 saved, 87 API calls, 4143 downloads, 478.9 MB
+2026-12-11 10:23:02  Progress: 4350/8855 tried, 4193 saved, 88 API calls, 4193 downloads, 484.1 MB
+2026-12-11 10:23:39  Progress: 4400/8855 tried, 4243 saved, 89 API calls, 4243 downloads, 489.2 MB
+2026-12-11 10:23:46  skip 1364273900777368 (SF bad): does not face the road (computed compass)
+2026-12-11 10:23:52  skip 377049355367737 (SF bad): does not face the road (computed compass)
+2026-12-11 10:23:52  skip 977152794052776 (SF bad): does not face the road (computed compass)
+2026-12-11 10:23:53  skip 1149281279555233 (SF bad): does not face the road (computed compass)
+2026-12-11 10:24:16  Progress: 4450/8855 tried, 4289 saved, 90 API calls, 4289 downloads, 493.7 MB
+2026-12-11 10:24:49  Progress: 4500/8855 tried, 4339 saved, 91 API calls, 4339 downloads, 498.2 MB
+2026-12-11 10:25:20  Progress: 4550/8855 tried, 4389 saved, 92 API calls, 4389 downloads, 501.4 MB
+2026-12-11 10:26:10  Progress: 4600/8855 tried, 4439 saved, 93 API calls, 4439 downloads, 504.7 MB
+2026-12-11 10:26:59  Progress: 4650/8855 tried, 4489 saved, 94 API calls, 4489 downloads, 507.9 MB
+2026-12-11 10:27:50  Progress: 4700/8855 tried, 4539 saved, 95 API calls, 4539 downloads, 510.9 MB
+2026-12-11 10:28:42  Progress: 4750/8855 tried, 4589 saved, 96 API calls, 4589 downloads, 514.1 MB
+2026-12-11 10:29:34  Progress: 4800/8855 tried, 4639 saved, 97 API calls, 4639 downloads, 517.4 MB
+2026-12-11 10:30:25  Progress: 4850/8855 tried, 4689 saved, 98 API calls, 4689 downloads, 520.6 MB
+2026-12-11 10:31:16  Progress: 4900/8855 tried, 4739 saved, 99 API calls, 4739 downloads, 523.7 MB
+2026-12-11 10:32:07  Progress: 4950/8855 tried, 4789 saved, 100 API calls, 4789 downloads, 527.0 MB
+2026-12-11 10:32:24  skip 772757047853828 (Detroit good): no thumb url
+2026-12-11 10:32:57  Progress: 5000/8855 tried, 4838 saved, 101 API calls, 4838 downloads, 530.2 MB
+2026-12-11 10:33:04  skip 213262554003283 (Detroit good): does not face the road (computed compass)
+2026-12-11 10:33:46  Progress: 5050/8855 tried, 4887 saved, 102 API calls, 4887 downloads, 533.4 MB
+2026-12-11 10:34:36  Progress: 5100/8855 tried, 4937 saved, 103 API calls, 4937 downloads, 536.5 MB
+2026-12-11 10:35:25  Progress: 5150/8855 tried, 4987 saved, 104 API calls, 4987 downloads, 539.5 MB
+2026-12-11 10:36:16  Progress: 5200/8855 tried, 5037 saved, 105 API calls, 5037 downloads, 542.6 MB
+2026-12-11 10:37:07  Progress: 5250/8855 tried, 5087 saved, 106 API calls, 5087 downloads, 546.0 MB
+2026-12-11 10:37:57  Progress: 5300/8855 tried, 5137 saved, 107 API calls, 5137 downloads, 549.2 MB
+2026-12-11 10:38:48  Progress: 5350/8855 tried, 5187 saved, 108 API calls, 5187 downloads, 552.3 MB
+2026-12-11 10:39:37  Progress: 5400/8855 tried, 5237 saved, 109 API calls, 5237 downloads, 555.5 MB
+2026-12-11 10:40:26  Progress: 5450/8855 tried, 5287 saved, 110 API calls, 5287 downloads, 558.6 MB
+2026-12-11 10:41:17  Progress: 5500/8855 tried, 5337 saved, 111 API calls, 5337 downloads, 561.8 MB
+2026-12-11 10:42:08  Progress: 5550/8855 tried, 5387 saved, 112 API calls, 5387 downloads, 565.1 MB
+2026-12-11 10:43:00  Progress: 5600/8855 tried, 5437 saved, 113 API calls, 5437 downloads, 568.5 MB
+2026-12-11 10:43:50  Progress: 5650/8855 tried, 5487 saved, 114 API calls, 5487 downloads, 572.2 MB
+2026-12-11 10:44:41  Progress: 5700/8855 tried, 5537 saved, 115 API calls, 5537 downloads, 575.6 MB
+2026-12-11 10:45:32  Progress: 5750/8855 tried, 5587 saved, 116 API calls, 5587 downloads, 579.0 MB
+2026-12-11 10:46:22  Progress: 5800/8855 tried, 5637 saved, 117 API calls, 5637 downloads, 582.1 MB
+2026-12-11 10:47:13  Progress: 5850/8855 tried, 5687 saved, 118 API calls, 5687 downloads, 585.5 MB
+2026-12-11 10:48:06  Progress: 5900/8855 tried, 5737 saved, 119 API calls, 5737 downloads, 588.8 MB
+2026-12-11 10:48:47  Progress: 5950/8855 tried, 5787 saved, 120 API calls, 5787 downloads, 592.0 MB
+2026-12-11 10:49:19  Progress: 6000/8855 tried, 5837 saved, 121 API calls, 5837 downloads, 595.1 MB
+2026-12-11 10:50:09  Progress: 6050/8855 tried, 5887 saved, 122 API calls, 5887 downloads, 598.2 MB
+2026-12-11 10:50:09  skip 361935746397776 (Detroit medium): no thumb url
+2026-12-11 10:50:58  Progress: 6100/8855 tried, 5936 saved, 123 API calls, 5936 downloads, 601.2 MB
+2026-12-11 10:51:49  Progress: 6150/8855 tried, 5986 saved, 124 API calls, 5986 downloads, 604.5 MB
+2026-12-11 10:52:40  Progress: 6200/8855 tried, 6036 saved, 125 API calls, 6036 downloads, 607.6 MB
+2026-12-11 10:53:30  Progress: 6250/8855 tried, 6086 saved, 126 API calls, 6086 downloads, 610.9 MB
+2026-12-11 10:54:21  Progress: 6300/8855 tried, 6136 saved, 127 API calls, 6136 downloads, 614.1 MB
+2026-12-11 10:55:12  Progress: 6350/8855 tried, 6186 saved, 128 API calls, 6186 downloads, 617.3 MB
+2026-12-11 10:55:51  skip 6304536109575984 (Detroit medium): no thumb url
+2026-12-11 10:55:59  Progress: 6400/8855 tried, 6235 saved, 129 API calls, 6235 downloads, 620.3 MB
+2026-12-11 10:56:50  Progress: 6450/8855 tried, 6285 saved, 130 API calls, 6285 downloads, 623.7 MB
+2026-12-11 10:57:21  skip 537911575041426 (Detroit medium): no thumb url
+2026-12-11 10:57:38  Progress: 6500/8855 tried, 6334 saved, 131 API calls, 6334 downloads, 626.9 MB
+2026-12-11 10:58:28  Progress: 6550/8855 tried, 6384 saved, 132 API calls, 6384 downloads, 630.0 MB
+2026-12-11 10:59:19  Progress: 6600/8855 tried, 6434 saved, 133 API calls, 6434 downloads, 633.4 MB
+2026-12-11 11:00:10  Progress: 6650/8855 tried, 6484 saved, 134 API calls, 6484 downloads, 636.4 MB
+2026-12-11 11:01:01  Progress: 6700/8855 tried, 6534 saved, 135 API calls, 6534 downloads, 639.6 MB
+2026-12-11 11:01:52  Progress: 6750/8855 tried, 6584 saved, 136 API calls, 6584 downloads, 643.0 MB
+2026-12-11 11:02:43  Progress: 6800/8855 tried, 6634 saved, 137 API calls, 6634 downloads, 646.3 MB
+2026-12-11 11:03:31  Progress: 6850/8855 tried, 6684 saved, 138 API calls, 6684 downloads, 649.6 MB
+2026-12-11 11:04:23  Progress: 6900/8855 tried, 6734 saved, 139 API calls, 6734 downloads, 652.7 MB
+2026-12-11 11:05:14  Progress: 6950/8855 tried, 6784 saved, 140 API calls, 6784 downloads, 655.9 MB
+2026-12-11 11:06:06  Progress: 7000/8855 tried, 6834 saved, 141 API calls, 6834 downloads, 659.2 MB
+2026-12-11 11:06:58  Progress: 7050/8855 tried, 6884 saved, 142 API calls, 6884 downloads, 662.5 MB
+2026-12-11 11:07:48  Progress: 7100/8855 tried, 6934 saved, 143 API calls, 6934 downloads, 665.5 MB
+2026-12-11 11:08:33  skip 1597509727373889 (Detroit medium): no thumb url
+2026-12-11 11:08:35  Progress: 7150/8855 tried, 6983 saved, 144 API calls, 6983 downloads, 668.5 MB
+2026-12-11 11:09:25  Progress: 7200/8855 tried, 7033 saved, 145 API calls, 7033 downloads, 671.7 MB
+2026-12-11 11:10:15  Progress: 7250/8855 tried, 7083 saved, 146 API calls, 7083 downloads, 675.1 MB
+2026-12-11 11:10:58  Progress: 7300/8855 tried, 7133 saved, 147 API calls, 7133 downloads, 678.2 MB
+2026-12-11 11:11:40  Progress: 7350/8855 tried, 7183 saved, 148 API calls, 7183 downloads, 681.2 MB
+2026-12-11 11:12:31  Progress: 7400/8855 tried, 7233 saved, 149 API calls, 7233 downloads, 684.7 MB
+2026-12-11 11:13:24  Progress: 7450/8855 tried, 7283 saved, 150 API calls, 7283 downloads, 688.2 MB
+2026-12-11 11:14:16  Progress: 7500/8855 tried, 7333 saved, 151 API calls, 7333 downloads, 691.7 MB
+2026-12-11 11:14:58  skip 529044818743007 (Detroit bad): does not face the road (computed compass)
+2026-12-11 11:15:05  Progress: 7550/8855 tried, 7382 saved, 152 API calls, 7382 downloads, 694.8 MB
+2026-12-11 11:15:57  Progress: 7600/8855 tried, 7432 saved, 153 API calls, 7432 downloads, 698.2 MB
+2026-12-11 11:16:47  Progress: 7650/8855 tried, 7482 saved, 154 API calls, 7482 downloads, 701.6 MB
+2026-12-11 11:17:36  Progress: 7700/8855 tried, 7532 saved, 155 API calls, 7532 downloads, 705.0 MB
+2026-12-11 11:18:28  Progress: 7750/8855 tried, 7582 saved, 156 API calls, 7582 downloads, 708.4 MB
+2026-12-11 11:19:18  Progress: 7800/8855 tried, 7632 saved, 157 API calls, 7632 downloads, 711.5 MB
+2026-12-11 11:19:49  skip 1724001984703864 (Detroit bad): no thumb url
+2026-12-11 11:19:50  skip 736370541591706 (Detroit bad): no thumb url
+2026-12-11 11:19:53  skip 1008684200480802 (Detroit bad): no thumb url
+2026-12-11 11:19:54  skip 1373897900139965 (Detroit bad): no thumb url
+2026-12-11 11:20:05  Progress: 7850/8855 tried, 7678 saved, 158 API calls, 7678 downloads, 714.7 MB
+2026-12-11 11:20:56  Progress: 7900/8855 tried, 7728 saved, 159 API calls, 7728 downloads, 717.8 MB
+2026-12-11 11:21:46  Progress: 7950/8855 tried, 7778 saved, 160 API calls, 7778 downloads, 721.1 MB
+2026-12-11 11:22:37  Progress: 8000/8855 tried, 7828 saved, 161 API calls, 7828 downloads, 724.2 MB
+2026-12-11 11:23:29  Progress: 8050/8855 tried, 7878 saved, 162 API calls, 7878 downloads, 727.5 MB
+2026-12-11 11:24:19  Progress: 8100/8855 tried, 7928 saved, 163 API calls, 7928 downloads, 730.8 MB
+2026-12-11 11:25:09  Progress: 8150/8855 tried, 7978 saved, 164 API calls, 7978 downloads, 734.0 MB
+2026-12-11 11:25:58  Progress: 8200/8855 tried, 8028 saved, 165 API calls, 8028 downloads, 737.0 MB
+2026-12-11 11:26:51  Progress: 8250/8855 tried, 8078 saved, 166 API calls, 8078 downloads, 740.2 MB
+2026-12-11 11:27:42  Progress: 8300/8855 tried, 8128 saved, 167 API calls, 8128 downloads, 743.4 MB
+2026-12-11 11:28:33  Progress: 8350/8855 tried, 8178 saved, 168 API calls, 8178 downloads, 746.8 MB
+2026-12-11 11:29:23  Progress: 8400/8855 tried, 8228 saved, 169 API calls, 8228 downloads, 750.5 MB
+2026-12-11 11:30:14  Progress: 8450/8855 tried, 8278 saved, 170 API calls, 8278 downloads, 753.6 MB
+2026-12-11 11:31:05  Progress: 8500/8855 tried, 8328 saved, 171 API calls, 8328 downloads, 757.0 MB
+2026-12-11 11:31:56  Progress: 8550/8855 tried, 8378 saved, 172 API calls, 8378 downloads, 760.4 MB
+2026-12-11 11:32:46  Progress: 8600/8855 tried, 8428 saved, 173 API calls, 8428 downloads, 763.6 MB
+2026-12-11 11:33:38  Progress: 8650/8855 tried, 8478 saved, 174 API calls, 8478 downloads, 766.8 MB
+2026-12-11 11:34:29  Progress: 8700/8855 tried, 8528 saved, 175 API calls, 8528 downloads, 770.0 MB
+2026-12-11 11:35:19  Progress: 8750/8855 tried, 8578 saved, 176 API calls, 8578 downloads, 773.5 MB
+2026-12-11 11:36:09  Progress: 8800/8855 tried, 8628 saved, 177 API calls, 8628 downloads, 776.9 MB
+2026-12-11 11:37:00  Progress: 8850/8855 tried, 8678 saved, 178 API calls, 8678 downloads, 780.2 MB
+2026-12-11 11:37:05  Progress: 8855/8855 tried, 8683 saved, 179 API calls, 8683 downloads, 780.5 MB
+2026-12-11 11:37:05  Done. Saved 8683, skipped 172: {'does not face the road (computed compass)': 161, 'no thumb url': 11}
+2026-12-11 11:37:05  API calls: 179, image downloads: 8683, batch links: True, thumb_1024 fallbacks: 11
+2026-12-11 11:37:05  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-11 11:37:05    Detroit flat: 4 photos, 4 with computed angle, 0 differ
+2026-12-11 11:37:05    Detroit pano: 4368 photos, 4359 with computed angle, 862 differ
+2026-12-11 11:37:05    NYC flat: 1047 photos, 1047 with computed angle, 5 differ
+2026-12-11 11:37:05    NYC pano: 146 photos, 108 with computed angle, 52 differ
+2026-12-11 11:37:05    SF flat: 1629 photos, 1629 with computed angle, 14 differ
+2026-12-11 11:37:05    SF pano: 1489 photos, 1482 with computed angle, 410 differ
+2026-12-11 11:37:05    flats that would fail the 30 deg road-direction rule with the computed angle: 0
+2026-12-11 11:37:05  Quality filter: rejected / total per city x class
+2026-12-11 11:37:05    NYC: good 27/442, medium 62/463, bad 25/288
+2026-12-11 11:37:05    SF: good 102/1486, medium 82/1015, bad 34/617
+2026-12-11 11:37:05    Detroit: good 150/1461, medium 133/1342, bad 130/1569
+2026-12-11 11:37:05    reasons (a photo can have several): {'low_contrast': 24, 'blurry': 393, 'rain_or_haze': 109, 'dark': 106, 'camera_mount': 4, 'hood_or_roof': 56, 'overexposed': 166}
+2026-12-11 11:37:05  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-11 11:37:05    sharpness: 62.5 / 138 / 231 / 453 / 1.33e+03
+2026-12-11 11:37:05    contrast: 26.3 / 38.7 / 47.4 / 55.4 / 68.3
+2026-12-11 11:37:05    brightness: 64 / 92.3 / 114 / 141 / 178
+2026-12-11 11:37:05    dark_frac: 0 / 0 / 0 / 0.0128 / 0.104
+2026-12-11 11:37:05    bright_frac: 0 / 0 / 0 / 0.0005 / 0.0353
+2026-12-11 11:37:05    edge_density: 0.0407 / 0.083 / 0.121 / 0.169 / 0.26
+2026-12-11 11:37:05    local_contrast: 4.02 / 7.08 / 10.5 / 15.6 / 24.1
+2026-12-11 11:37:05    blur_blocks: 0 / 0 / 0.104 / 0.25 / 0.479
+2026-12-11 11:37:05    bottom_std: 5.05 / 11 / 18.3 / 31.8 / 55.3
+2026-12-11 11:37:05    bottom_edges: 0 / 0.0098 / 0.0323 / 0.0783 / 0.248
+2026-12-11 11:37:05    bottom_yellow: 0 / 0 / 0 / 0 / 0.0273
+2026-12-11 11:37:05    top_bottom_diff: -62.6 / -11.4 / 23.7 / 59 / 112
+2026-12-11 11:37:14  Sheet saved: sheets/NYC_good.png (442 tiles)
+2026-12-11 11:37:24  Sheet saved: sheets/NYC_medium.png (463 tiles)
+2026-12-11 11:37:30  Sheet saved: sheets/NYC_bad.png (288 tiles)
+2026-12-11 11:38:00  Sheet saved: sheets/SF_good.png (1486 tiles)
+2026-12-11 11:38:20  Sheet saved: sheets/SF_medium.png (1015 tiles)
+2026-12-11 11:38:33  Sheet saved: sheets/SF_bad.png (617 tiles)
+2026-12-11 11:39:03  Sheet saved: sheets/Detroit_good.png (1461 tiles)
+2026-12-11 11:39:29  Sheet saved: sheets/Detroit_medium.png (1342 tiles)
+2026-12-11 11:40:02  Sheet saved: sheets/Detroit_bad.png (1569 tiles)
+2026-12-11 11:40:02  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-11 11:40:04  Sheet saved: sheets/quality_rejected_NYC.png (114 tiles)
+2026-12-11 11:40:17  Sheet saved: sheets/quality_kept_NYC.png (1079 tiles)
+2026-12-11 11:40:19  Sheet saved: sheets/quality_rejected_SF.png (218 tiles)
+2026-12-11 11:40:54  Sheet saved: sheets/quality_kept_SF.png (2900 tiles)
+2026-12-11 11:40:59  Sheet saved: sheets/quality_rejected_Detroit.png (413 tiles)
+2026-12-11 11:41:48  Sheet saved: sheets/quality_kept_Detroit.png (3959 tiles)
+2026-12-11 11:41:48  Total size of photos: 2432.2 MB

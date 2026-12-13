@@ -6,6 +6,8 @@
   --border-color: rgb(212, 220, 198);
   --body-text: #64748B;
   --soft-green: #F1F5EF;
+  --divider: #E7ECE3; /* lighter sage hairline inside cards */
+  --card-shadow: 0 1px 2px rgba(31, 41, 55, 0.06), 0 4px 14px rgba(31, 41, 55, 0.07);
 
   position: fixed;
   inset: 0;
@@ -25,31 +27,32 @@
   background-color: #FFFFFF;
   border: 1px solid var(--border-color);
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+  box-shadow: var(--card-shadow);
 }
 
-/* ---------- Top bar ---------- */
+/* ---------- Search card (top left) ---------- */
 .map-topbar {
   top: 12px;
   left: 12px;
-  right: 12px;
+  width: 360px;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 10px 16px;
+  gap: 12px;
+  padding: 8px 8px 8px 14px;
 }
 
 .topbar-brand {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1px;
 }
 
 .brand-link {
   color: var(--title);
   font-weight: 700;
-  font-size: 19px;
+  font-size: 17px;
   text-decoration: none;
 }
 
@@ -57,22 +60,31 @@
   color: var(--buttons);
 }
 
-.sample-badge {
-  background-color: #FEF3C7;
-  color: #92400E;
-  border: 1px solid #FCD34D;
-  border-radius: 999px;
-  padding: 2px 10px;
-  font-size: 12px;
-  font-weight: 700;
+/* quiet "Sample data" note with a small amber dot */
+.sample-note {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--body-text);
   white-space: nowrap;
+  cursor: help;
+}
+
+.sample-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #EAB308;
+  flex-shrink: 0;
 }
 
 .topbar-search {
   position: relative;
   display: flex;
   align-items: center;
-  flex: 0 1 340px;
+  flex: 1;
+  min-width: 0;
 }
 
 .search-icon {
@@ -82,32 +94,39 @@
   pointer-events: none;
 }
 
+/* no inner box: just a light fill inside the card */
 .topbar-search input {
   width: 100%;
-  padding: 8px 12px 8px 34px;
+  min-width: 0;
+  padding: 7px 10px 7px 32px;
   font-family: inherit;
   font-size: 16px; /* 16px stops phones from zooming in on focus */
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 8px;
-  background-color: #FAFBF9;
+  background-color: var(--soft-green);
   color: var(--title);
+}
+
+.topbar-search input::placeholder {
+  color: var(--body-text);
 }
 
 .topbar-search input:focus {
   outline: 2px solid var(--buttons);
-  outline-offset: -1px;
+  outline-offset: 0;
 }
 
 .search-error {
   position: absolute;
   top: 100%;
   left: 4px;
-  margin-top: 4px;
+  margin-top: 6px;
   font-size: 12px;
   color: #B91C1C;
   background: #FFFFFF;
   padding: 2px 6px;
   border-radius: 4px;
+  box-shadow: var(--card-shadow);
 }
 
 /* ---------- Legend ---------- */
@@ -115,36 +134,53 @@
   left: 12px;
   bottom: 28px;
   width: 240px;
-  overflow: hidden;
+  /* short wide screens (phone in landscape): scroll instead of covering the search card */
+  max-height: calc(100% - 120px);
+  overflow-y: auto;
 }
 
 .legend-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   width: 100%;
-  padding: 10px 14px;
+  padding: 10px 14px 8px 14px;
   background: none;
   border: none;
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 13px;
+  font-weight: 600;
   color: var(--title);
   cursor: pointer;
 }
 
 .legend-chevron {
-  font-size: 18px;
+  font-size: 16px;
+  line-height: 1;
   color: var(--body-text);
+}
+
+/* stacked bar: each class gets a slice as wide as its share */
+.legend-bar {
+  display: flex;
+  height: 6px;
+  margin: 0 14px 12px 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: var(--divider);
+}
+
+.legend-bar-part {
+  height: 100%;
 }
 
 .legend-body {
   padding: 0 14px 12px 14px;
-  border-top: 1px solid var(--border-color);
 }
 
 .legend-list {
   list-style: none;
-  margin: 8px 0;
+  margin: 0 -6px 8px -6px;
   padding: 0;
 }
 
@@ -153,11 +189,11 @@
   align-items: center;
   gap: 10px;
   width: 100%;
-  padding: 5px 6px;
+  padding: 4px 6px;
   background: none;
   border: none;
   border-radius: 6px;
-  font-size: 14px;
+  font-size: 13px;
   color: var(--title);
   cursor: pointer;
   text-align: left;
@@ -168,17 +204,16 @@
 }
 
 .legend-row.is-hidden {
-  opacity: 0.4;
+  opacity: 0.6;
 }
 
-.legend-row.is-hidden .legend-label {
-  text-decoration: line-through;
-}
-
+/* fill and border colour come from Legend.jsx; hidden rows get a transparent fill */
 .legend-swatch {
-  width: 22px;
-  height: 6px;
-  border-radius: 3px;
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border: 1.5px solid;
+  border-radius: 50%;
   flex-shrink: 0;
 }
 
@@ -187,40 +222,39 @@
 }
 
 .legend-count {
-  color: var(--body-text);
-  font-size: 13px;
+  color: var(--title);
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
 
-.legend-slider {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  font-size: 13px;
+.legend-percent {
   color: var(--body-text);
 }
 
-.legend-slider input {
-  accent-color: var(--buttons);
-  width: 100%;
-}
-
 .legend-hint {
-  margin: 8px 0 0 0;
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--divider);
   font-size: 12px;
   color: var(--body-text);
   line-height: 1.4;
 }
 
-/* ---------- Side panel ---------- */
+/* ---------- Details panel ---------- */
 .segment-panel {
-  top: 84px;
+  top: 96px; /* below the zoom buttons */
   right: 12px;
-  bottom: 28px;
-  width: 360px;
-  padding: 18px;
+  width: 340px;
+  height: auto;
+  max-height: calc(100% - 96px - 28px);
+  padding: 16px 18px 14px 18px;
   overflow-y: auto;
   box-sizing: border-box;
+}
+
+/* the grab handle is only for the phone bottom sheet */
+.sheet-handle {
+  display: none;
 }
 
 .panel-header {
@@ -231,14 +265,16 @@
 }
 
 .panel-title {
-  margin: 0 0 10px 0;
-  font-size: 21px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
   line-height: 1.25;
   color: var(--title);
 }
 
 .icon-button {
   display: flex;
+  margin: -2px -6px 0 0;
   padding: 4px;
   background: none;
   border: 1px solid transparent;
@@ -252,47 +288,107 @@
   color: var(--title);
 }
 
-.condition-badge {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 999px;
-  color: #FFFFFF;
-  font-weight: 700;
-  font-size: 14px;
-}
-
-.condition-badge.no-data {
-  background-color: #E5E7EB;
-  color: #4B5563;
-}
-
-.panel-stats {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin: 18px 0;
-}
-
-.panel-stats div {
-  background-color: var(--soft-green);
-  border-radius: 8px;
-  padding: 8px 10px;
-}
-
-.panel-stats dt {
-  font-size: 12px;
+.panel-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 13px;
   color: var(--body-text);
 }
 
-.panel-stats dd {
-  margin: 2px 0 0 0;
+.panel-score {
+  margin: 16px 0 8px 0;
+}
+
+.panel-score p {
+  margin: 0;
+}
+
+.score-line {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.score-number {
+  font-size: 36px;
   font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--title);
+}
+
+.score-out-of {
   font-size: 15px;
+  color: var(--body-text);
 }
 
-.panel-note {
-  color: var(--body-text);
+.panel-score .score-condition {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
   font-size: 14px;
+  font-weight: 700;
+}
+
+.panel-unrated {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--body-text);
+}
+
+.panel-score .panel-note {
+  margin-top: 4px;
+  color: var(--body-text);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* facts: label on the left, value on the right, hairline between rows */
+.panel-facts {
+  margin: 0;
+}
+
+.panel-facts div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--divider);
+}
+
+.panel-facts div:last-child {
+  border-bottom: none;
+}
+
+.panel-facts dt {
+  font-size: 13px;
+  color: var(--body-text);
+}
+
+.panel-facts dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.panel-photos {
+  margin-top: 12px;
+}
+
+.panel-section-label {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--title);
+}
+
+.panel-section-count {
+  margin-left: 4px;
+  font-weight: 400;
+  color: var(--body-text);
 }
 
 .photo-strip {
@@ -301,6 +397,8 @@
   overflow-x: auto;
   padding-bottom: 6px;
   scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
 }
 
 .photo {
@@ -314,7 +412,6 @@
   height: 100px;
   object-fit: cover;
   border-radius: 8px;
-  border: 1px solid var(--border-color);
   display: block;
   background-color: #EEF2EC;
 }
@@ -341,9 +438,9 @@
 }
 
 .panel-id {
-  margin: 14px 0 0 0;
+  margin: 12px 0 0 0;
   font-size: 11px;
-  color: #9CA3AF;
+  color: var(--body-text);
 }
 
 /* ---------- Tooltip ---------- */
@@ -359,7 +456,7 @@
   background-color: #FFFFFF;
   border: 1px solid var(--border-color);
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--card-shadow);
   font-size: 13px;
   white-space: nowrap;
 }
@@ -406,42 +503,103 @@
   background-color: var(--button-hover);
 }
 
-/* zoom buttons go top-left, just under the top bar */
-.map-page .maplibregl-ctrl-top-left {
-  top: 72px;
+/* zoom buttons sit top-right, in the same card style */
+.map-page .maplibregl-ctrl-top-right .maplibregl-ctrl {
+  margin: 12px 12px 0 0;
+}
+
+.map-page .maplibregl-ctrl-group:not(:empty) {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
 }
 
 /* ---------- Phones ---------- */
 @media (max-width: 699px) {
   .map-topbar {
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 8px 12px;
+    right: 12px;
+    width: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 8px;
   }
 
-  .topbar-search {
-    flex: 1 1 100%;
+  .topbar-brand {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 0 4px;
   }
 
-  /* the top bar is two rows on phones */
-  .map-page .maplibregl-ctrl-top-left {
-    top: 108px;
+  .brand-link {
+    font-size: 15px;
+  }
+
+  /* the search card is two rows on phones, so the zoom buttons go below it */
+  .map-page .maplibregl-ctrl-top-right {
+    top: 86px;
   }
 
   .legend {
     width: auto;
+    min-width: 180px;
     max-width: calc(100% - 90px);
     bottom: 24px;
   }
 
+  /* the bottom sheet covers the legend anyway */
+  .map-page.has-selection .legend {
+    display: none;
+  }
+
+  /* bottom sheet: fits its content up to half the screen, or 88% when expanded */
   .segment-panel {
     top: auto;
     left: 0;
     right: 0;
     bottom: 0;
     width: 100%;
-    max-height: 55vh;
+    max-height: 50%;
+    padding: 0 16px 14px 16px;
     border-radius: 16px 16px 0 0;
     border-bottom: none;
+    transition: max-height 0.2s ease;
   }
+
+  .segment-panel.is-expanded {
+    max-height: 88%;
+  }
+
+  /* sticky so the handle stays reachable while the sheet scrolls */
+  .sheet-handle {
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    width: calc(100% + 32px);
+    margin: 0 -16px 4px -16px;
+    padding: 8px 0 8px 0;
+    background-color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+  }
+
+  .sheet-handle-bar {
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background-color: #D1D5DB;
+  }
+}
+
+/* ---------- Keyboard focus ---------- */
+.legend-header:focus-visible,
+.legend-row:focus-visible,
+.icon-button:focus-visible,
+.sheet-handle:focus-visible {
+  outline: 2px solid var(--buttons);
+  outline-offset: -2px;
 }

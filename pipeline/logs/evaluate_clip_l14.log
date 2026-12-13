@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+finetune_clip_l14 val:     photo bal_acc 0.444 f1 0.439 | road bal_acc 0.456 f1 0.452 (n_roads 141)
+finetune_clip_l14 Detroit: photo bal_acc 0.362 f1 0.248 | road bal_acc 0.345 f1 0.218 (n_roads 712) CI {'photo': [0.3486, 0.3751], 'road': [0.329, 0.3607]}
+Detroit good/bad AUC photo 0.6969 road 0.7273

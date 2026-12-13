@@ -1,0 +1,111 @@
+- generic [ref=f3e3]:
+  - generic [ref=f3e4]:
+    - region "Map" [ref=f3e5]
+    - generic:
+      - generic [ref=f3e16]:
+        - button "Zoom in" [ref=f3e17] [cursor=pointer]
+        - button "Zoom out" [ref=f3e19] [cursor=pointer]
+      - group [ref=f3e6]:
+        - generic "Toggle attribution" [ref=f3e7] [cursor=pointer]
+        - generic [ref=f3e8]:
+          - link "MapLibre" [ref=f3e21] [cursor=pointer]:
+            - /url: https://maplibre.org/
+          - text: "|"
+          - link "OpenFreeMap" [ref=f3e22] [cursor=pointer]:
+            - /url: https://openfreemap.org
+          - link "© OpenMapTiles" [ref=f3e23] [cursor=pointer]:
+            - /url: https://www.openmaptiles.org/
+          - text: Data from
+          - link "OpenStreetMap" [ref=f3e24] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+  - banner [ref=f3e10]:
+    - generic [ref=f3e11]:
+      - link "StreetGrade" [ref=f3e12] [cursor=pointer]:
+        - /url: /
+      - generic "Ratings in this file are randomly generated placeholders" [ref=f3e26]: Sample data
+    - search [ref=f3e13]:
+      - combobox "Search for a street by name" [ref=f3e14]
+  - generic [ref=f3e27]:
+    - button "Road condition −" [expanded] [ref=f3e28] [cursor=pointer]:
+      - generic [ref=f3e29]: Road condition
+      - generic [ref=f3e30]: −
+    - generic [ref=f3e31]:
+      - list [ref=f3e32]:
+        - listitem [ref=f3e33]:
+          - button "Excellent 1,100" [pressed] [ref=f3e34] [cursor=pointer]:
+            - generic [ref=f3e36]: Excellent
+            - generic [ref=f3e37]: 1,100
+        - listitem [ref=f3e38]:
+          - button "Good 1,059" [pressed] [ref=f3e39] [cursor=pointer]:
+            - generic [ref=f3e41]: Good
+            - generic [ref=f3e42]: 1,059
+        - listitem [ref=f3e43]:
+          - button "Fair 1,083" [pressed] [ref=f3e44] [cursor=pointer]:
+            - generic [ref=f3e46]: Fair
+            - generic [ref=f3e47]: 1,083
+        - listitem [ref=f3e48]:
+          - button "Poor 1,003" [pressed] [ref=f3e49] [cursor=pointer]:
+            - generic [ref=f3e51]: Poor
+            - generic [ref=f3e52]: 1,003
+        - listitem [ref=f3e53]:
+          - button "Critical 1,069" [pressed] [ref=f3e54] [cursor=pointer]:
+            - generic [ref=f3e56]: Critical
+            - generic [ref=f3e57]: 1,069
+        - listitem [ref=f3e58]:
+          - button "No data 1,669" [pressed] [ref=f3e59] [cursor=pointer]:
+            - generic [ref=f3e61]: No data
+            - generic [ref=f3e62]: 1,669
+      - generic [ref=f3e63]:
+        - generic [ref=f3e64]:
+          - text: "Min. confidence:"
+          - strong [ref=f3e65]: 0%
+        - 'slider "Min. confidence: 0%" [ref=f3e66]': "0"
+      - paragraph [ref=f3e67]: Click a class to show or hide it. Faded lines are less certain.
+  - complementary "Road segment details" [ref=f3e68]:
+    - generic [ref=f3e69]:
+      - heading "Unnamed road" [level=2] [ref=f3e70]
+      - button "Close details" [ref=f3e71] [cursor=pointer]
+    - generic [ref=f3e75]: Poor
+    - generic [ref=f3e76]:
+      - generic [ref=f3e77]:
+        - term [ref=f3e78]: Score
+        - definition [ref=f3e79]: 22 / 100
+      - generic [ref=f3e80]:
+        - term [ref=f3e81]: Confidence
+        - definition [ref=f3e82]: 74%
+      - generic [ref=f3e83]:
+        - term [ref=f3e84]: Photos
+        - definition [ref=f3e85]: "5"
+      - generic [ref=f3e86]:
+        - term [ref=f3e87]: Length
+        - definition [ref=f3e88]: 13 m
+      - generic [ref=f3e89]:
+        - term [ref=f3e90]: Road type
+        - definition [ref=f3e91]: Motorway link
+    - generic [ref=f3e92]:
+      - figure "Poor 2025-01-05" [ref=f3e93]:
+        - img "Street photo 1" [ref=f3e94]
+        - generic [ref=f3e95]:
+          - text: Poor
+          - generic [ref=f3e97]: 2025-01-05
+      - figure "Poor 2025-12-06" [ref=f3e98]:
+        - img "Street photo 2" [ref=f3e99]
+        - generic [ref=f3e100]:
+          - text: Poor
+          - generic [ref=f3e102]: 2025-12-06
+      - figure "Good 2025-02-24" [ref=f3e103]:
+        - img "Street photo 3" [ref=f3e104]
+        - generic [ref=f3e105]:
+          - text: Good
+          - generic [ref=f3e107]: 2025-02-24
+      - figure "Poor 2025-05-25" [ref=f3e108]:
+        - img "Street photo 4" [ref=f3e109]
+        - generic [ref=f3e110]:
+          - text: Poor
+          - generic [ref=f3e112]: 2025-05-25
+      - figure "Poor 2025-04-15" [ref=f3e113]:
+        - img "Street photo 5" [ref=f3e114]
+        - generic [ref=f3e115]:
+          - text: Poor
+          - generic [ref=f3e117]: 2025-04-15
+    - paragraph [ref=f3e118]: seg_15374220_0

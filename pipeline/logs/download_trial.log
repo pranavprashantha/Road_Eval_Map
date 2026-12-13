@@ -1,0 +1,417 @@
+2026-12-10 19:04:20  Mapillary token: found. Starting (pid 239427, trial=True)
+2026-12-10 19:04:21  NYC: 25338 rows with label_12m, dropped {'before 2018': 506, 'no position or line': 0, 'near segment end': 13308}
+2026-12-10 19:04:21  NYC: 11524 unique photos, 0 in several segments (kept closest), 0 dropped for class disagreement
+2026-12-10 19:04:21  NYC: 11524 candidate photos
+2026-12-10 19:04:21    NYC good: picked 50 photos (15 panos) from 15 segments (of 127 with photos)
+2026-12-10 19:04:21    NYC medium: picked 50 photos (11 panos) from 11 segments (of 112 with photos)
+2026-12-10 19:04:21    NYC bad: picked 50 photos (11 panos) from 14 segments (of 64 with photos)
+2026-12-10 19:04:31  SF: 290351 rows with label_12m, dropped {'before 2018': 1940, 'no position or line': 0, 'near segment end': 138045}
+2026-12-10 19:04:31  SF: 148898 unique photos, 536 in several segments (kept closest), 930 dropped for class disagreement
+2026-12-10 19:04:31  SF: 147968 candidate photos
+2026-12-10 19:04:31    SF good: picked 50 photos (28 panos) from 11 segments (of 343 with photos)
+2026-12-10 19:04:31    SF medium: picked 50 photos (18 panos) from 12 segments (of 264 with photos)
+2026-12-10 19:04:31    SF bad: picked 50 photos (17 panos) from 12 segments (of 144 with photos)
+2026-12-10 19:04:34  Detroit: dropped {'outside 365 days': 285777, 'no position': 0, 'near segment end': 71678}
+2026-12-10 19:04:34  Detroit: 77660 unique photos, 10 in several segments (kept closest), 56 dropped for class disagreement
+2026-12-10 19:04:34  Detroit: 77604 candidate photos
+2026-12-10 19:04:34    Detroit good: picked 50 photos (50 panos) from 14 segments (of 230 with photos)
+2026-12-10 19:04:34    Detroit medium: picked 50 photos (50 panos) from 14 segments (of 242 with photos)
+2026-12-10 19:04:34    Detroit bad: picked 50 photos (50 panos) from 13 segments (of 255 with photos)
+2026-12-10 19:04:34  Selection saved: 450 photos
+2026-12-10 19:04:34  Already done: 0, to do: 450
+2026-12-10 19:04:34  Batch link test: 3 of 3 ids came back with links
+2026-12-10 19:05:05  Progress: 50/450 tried, 50 saved, 2 API calls, 50 downloads, 5.6 MB
+2026-12-10 19:05:35  Progress: 100/450 tried, 100 saved, 3 API calls, 100 downloads, 11.4 MB
+2026-12-10 19:06:07  Progress: 150/450 tried, 150 saved, 4 API calls, 150 downloads, 17.0 MB
+2026-12-10 19:06:39  Progress: 200/450 tried, 200 saved, 5 API calls, 200 downloads, 22.7 MB
+2026-12-10 19:07:04  Progress: 250/450 tried, 250 saved, 6 API calls, 250 downloads, 28.5 MB
+2026-12-10 19:07:35  Progress: 300/450 tried, 300 saved, 7 API calls, 300 downloads, 34.4 MB
+2026-12-10 19:08:19  Progress: 350/450 tried, 350 saved, 8 API calls, 350 downloads, 39.4 MB
+2026-12-10 19:09:05  Progress: 400/450 tried, 400 saved, 9 API calls, 400 downloads, 44.3 MB
+2026-12-10 19:09:50  Progress: 450/450 tried, 450 saved, 10 API calls, 450 downloads, 48.9 MB
+2026-12-10 19:09:50  Done. Saved 450, skipped 0: {}
+2026-12-10 19:09:50  API calls: 10, image downloads: 450, batch links: True
+2026-12-10 19:09:51  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 19:09:52  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 19:09:53  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 19:09:54  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 19:09:55  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 19:09:56  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 19:09:57  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 19:09:58  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 19:10:00  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 19:10:00  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 19:10:00  Total size of trial_photos: 115.8 MB
+2026-12-10 19:10:20  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 19:10:21  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 19:10:22  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 19:10:24  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 19:10:25  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 19:10:26  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 19:10:27  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 19:10:28  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 19:10:29  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 19:10:29  Sheet saved: sheets/size_compare.png (6 examples)
+----- re-run with new crop + quality filter -----
+2026-12-10 21:27:01  Mapillary token: found. Starting (pid 255688, trial=True)
+2026-12-10 21:27:01  Crop settings: {'pitch': -8, 'fov': 90, 'pano_trim': 0.25, 'flat_top': 0.35, 'flat_bottom': 0.15}
+2026-12-10 21:27:02  NYC: 25338 rows with label_12m, dropped {'before 2018': 506, 'no position or line': 0, 'near segment end': 13308}
+2026-12-10 21:27:02  NYC: 11524 unique photos, 0 in several segments (kept closest), 0 dropped for class disagreement
+2026-12-10 21:27:02  NYC: 11524 candidate photos
+2026-12-10 21:27:02    NYC good: picked 50 photos (15 panos) from 15 segments (of 127 with photos)
+2026-12-10 21:27:02    NYC medium: picked 50 photos (11 panos) from 11 segments (of 112 with photos)
+2026-12-10 21:27:02    NYC bad: picked 50 photos (11 panos) from 14 segments (of 64 with photos)
+2026-12-10 21:27:13  SF: 290351 rows with label_12m, dropped {'before 2018': 1940, 'no position or line': 0, 'near segment end': 138045}
+2026-12-10 21:27:13  SF: 148898 unique photos, 536 in several segments (kept closest), 930 dropped for class disagreement
+2026-12-10 21:27:13  SF: 147968 candidate photos
+2026-12-10 21:27:13    SF good: picked 50 photos (28 panos) from 11 segments (of 343 with photos)
+2026-12-10 21:27:13    SF medium: picked 50 photos (18 panos) from 12 segments (of 264 with photos)
+2026-12-10 21:27:13    SF bad: picked 50 photos (17 panos) from 12 segments (of 144 with photos)
+2026-12-10 21:27:15  Detroit: dropped {'outside 365 days': 285777, 'no position': 0, 'near segment end': 71678}
+2026-12-10 21:27:15  Detroit: 77660 unique photos, 10 in several segments (kept closest), 56 dropped for class disagreement
+2026-12-10 21:27:15  Detroit: 77604 candidate photos
+2026-12-10 21:27:15    Detroit good: picked 50 photos (50 panos) from 14 segments (of 230 with photos)
+2026-12-10 21:27:15    Detroit medium: picked 50 photos (50 panos) from 14 segments (of 242 with photos)
+2026-12-10 21:27:15    Detroit bad: picked 50 photos (50 panos) from 13 segments (of 255 with photos)
+2026-12-10 21:27:15  Selection saved: 450 photos
+2026-12-10 21:27:15  Manifest has old columns: renamed to manifest_old_format.csv, starting a new one
+2026-12-10 21:27:15  Already done: 0, to do: 450
+2026-12-10 21:27:15  Batch link test: 3 of 3 ids came back with links
+2026-12-10 21:27:35  Progress: 50/450 tried, 50 saved, 2 API calls, 50 downloads, 129.4 MB
+2026-12-10 21:27:58  Progress: 100/450 tried, 100 saved, 3 API calls, 100 downloads, 146.2 MB
+2026-12-10 21:28:22  Progress: 150/450 tried, 150 saved, 4 API calls, 150 downloads, 161.4 MB
+2026-12-10 21:28:38  Progress: 200/450 tried, 200 saved, 5 API calls, 200 downloads, 172.8 MB
+2026-12-10 21:28:54  Progress: 250/450 tried, 250 saved, 6 API calls, 250 downloads, 186.8 MB
+2026-12-10 21:29:16  Progress: 300/450 tried, 300 saved, 7 API calls, 300 downloads, 199.5 MB
+2026-12-10 21:29:28  Progress: 350/450 tried, 350 saved, 8 API calls, 350 downloads, 207.3 MB
+2026-12-10 21:29:38  Progress: 400/450 tried, 400 saved, 9 API calls, 400 downloads, 214.9 MB
+2026-12-10 21:29:50  Progress: 450/450 tried, 450 saved, 10 API calls, 450 downloads, 222.1 MB
+2026-12-10 21:29:50  Done. Saved 450, skipped 0: {}
+2026-12-10 21:29:50  API calls: 10, image downloads: 450, batch links: True, thumb_1024 fallbacks: 0
+2026-12-10 21:29:50  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 21:29:50    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 21:29:50    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 21:29:50    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 21:29:50    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 21:29:50    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 21:29:50    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 21:29:50  Quality filter: rejected / total per city x class
+2026-12-10 21:29:50    NYC: good 13/50, medium 10/50, bad 16/50
+2026-12-10 21:29:50    SF: good 8/50, medium 15/50, bad 21/50
+2026-12-10 21:29:50    Detroit: good 17/50, medium 29/50, bad 28/50
+2026-12-10 21:29:50    reasons (a photo can have several): {'hood_or_roof': 37, 'dark': 7, 'low_contrast': 79, 'rain_or_haze': 15, 'blurry': 8, 'overexposed': 59}
+2026-12-10 21:29:50  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 21:29:50    sharpness: 95.9 / 194 / 317 / 598 / 1.43e+03
+2026-12-10 21:29:50    contrast: 36.6 / 46 / 56.3 / 67 / 78.6
+2026-12-10 21:29:50    brightness: 88.8 / 111 / 131 / 150 / 178
+2026-12-10 21:29:50    dark_frac: 0 / 0.0016 / 0.0146 / 0.0415 / 0.154
+2026-12-10 21:29:50    bright_frac: 0 / 0.0001 / 0.00905 / 0.0745 / 0.259
+2026-12-10 21:29:50    edge_density: 0.06 / 0.0902 / 0.121 / 0.169 / 0.282
+2026-12-10 21:29:50    local_contrast: 4.1 / 7.07 / 10.6 / 15.2 / 24.2
+2026-12-10 21:29:50    blur_blocks: 0 / 0.0625 / 0.208 / 0.333 / 0.479
+2026-12-10 21:29:50    bottom_std: 7.9 / 20.6 / 33.9 / 44.8 / 62.8
+2026-12-10 21:29:50    bottom_edges: 0.000945 / 0.0347 / 0.0791 / 0.122 / 0.192
+2026-12-10 21:29:51  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 21:29:52  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 21:29:53  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 21:29:54  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 21:29:55  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 21:29:56  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 21:29:57  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 21:29:58  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 21:29:59  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 21:29:59  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 21:30:00  Sheet saved: sheets/quality_rejected_NYC.png (39 tiles)
+2026-12-10 21:30:01  Sheet saved: sheets/quality_kept_NYC.png (111 tiles)
+2026-12-10 21:30:02  Sheet saved: sheets/quality_rejected_SF.png (44 tiles)
+2026-12-10 21:30:03  Sheet saved: sheets/quality_kept_SF.png (106 tiles)
+2026-12-10 21:30:04  Sheet saved: sheets/quality_rejected_Detroit.png (74 tiles)
+2026-12-10 21:30:05  Sheet saved: sheets/quality_kept_Detroit.png (76 tiles)
+2026-12-10 21:30:05  hand_check.csv written: 198 photos
+2026-12-10 21:30:05  Total size of trial_photos: 257.2 MB
+2026-12-10 21:30:24  Sheet saved: sheets/pano_pitch_compare.png (18 panos)
+2026-12-10 21:30:25  Sheet saved: sheets/flat_crop_compare.png (18 photos)
+2026-12-10 21:31:33  Sheet saved: sheets/pano_pitch_compare.png (18 panos)
+2026-12-10 21:31:35  Sheet saved: sheets/flat_crop_compare.png (18 photos)
+2026-12-10 21:32:16  Sheet saved: sheets/pano_pitch_compare.png (18 panos)
+2026-12-10 21:32:17  Sheet saved: sheets/flat_crop_compare.png (18 photos)
+2026-12-10 21:32:18  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 21:32:53  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 21:32:53  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 21:32:53    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 21:32:53    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 21:32:53    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 21:32:53    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 21:32:53    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 21:32:53    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 21:32:53  Quality filter: rejected / total per city x class
+2026-12-10 21:32:53    NYC: good 15/50, medium 10/50, bad 16/50
+2026-12-10 21:32:53    SF: good 13/50, medium 15/50, bad 24/50
+2026-12-10 21:32:53    Detroit: good 23/50, medium 37/50, bad 30/50
+2026-12-10 21:32:53    reasons (a photo can have several): {'dark': 7, 'low_contrast': 104, 'rain_or_haze': 37, 'hood_or_roof': 50, 'blurry': 16, 'upside_down': 4, 'overexposed': 65}
+2026-12-10 21:32:53  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 21:32:53    sharpness: 68 / 136 / 249 / 552 / 1.58e+03
+2026-12-10 21:32:53    contrast: 35.8 / 46.1 / 55.8 / 66.2 / 78.1
+2026-12-10 21:32:53    brightness: 84.9 / 113 / 133 / 152 / 183
+2026-12-10 21:32:53    dark_frac: 0 / 0.0009 / 0.0081 / 0.0307 / 0.151
+2026-12-10 21:32:53    bright_frac: 0 / 0 / 0.00435 / 0.0685 / 0.293
+2026-12-10 21:32:53    edge_density: 0.0504 / 0.0822 / 0.117 / 0.175 / 0.29
+2026-12-10 21:32:53    local_contrast: 3.62 / 6.4 / 9.91 / 15.8 / 25.2
+2026-12-10 21:32:53    blur_blocks: 0 / 0.0833 / 0.25 / 0.396 / 0.542
+2026-12-10 21:32:53    bottom_std: 6.72 / 14.5 / 24.1 / 36.6 / 57.7
+2026-12-10 21:32:53    bottom_edges: 0.0004 / 0.0176 / 0.0442 / 0.0959 / 0.228
+2026-12-10 21:32:53    bottom_yellow: 0 / 0 / 0 / 0 / 0.00884
+2026-12-10 21:32:53    top_bottom_diff: -31.8 / 13.3 / 49.2 / 105 / 140
+2026-12-10 21:32:54  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 21:32:55  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 21:32:56  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 21:32:57  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 21:32:58  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 21:32:59  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 21:33:00  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 21:33:01  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 21:33:02  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 21:33:03  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 21:33:03  Sheet saved: sheets/quality_rejected_NYC.png (41 tiles)
+2026-12-10 21:33:04  Sheet saved: sheets/quality_kept_NYC.png (109 tiles)
+2026-12-10 21:33:05  Sheet saved: sheets/quality_rejected_SF.png (52 tiles)
+2026-12-10 21:33:06  Sheet saved: sheets/quality_kept_SF.png (98 tiles)
+2026-12-10 21:33:07  Sheet saved: sheets/quality_rejected_Detroit.png (90 tiles)
+2026-12-10 21:33:08  Sheet saved: sheets/quality_kept_Detroit.png (60 tiles)
+2026-12-10 21:33:08  hand_check.csv written: 196 photos
+2026-12-10 21:33:08  Total size of trial_photos: 266.0 MB
+2026-12-10 21:33:38  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 21:34:15  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 21:34:15  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 21:34:15    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 21:34:15    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 21:34:15    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 21:34:15    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 21:34:15    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 21:34:15    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 21:34:15  Quality filter: rejected / total per city x class
+2026-12-10 21:34:15    NYC: good 9/50, medium 27/50, bad 13/50
+2026-12-10 21:34:15    SF: good 7/50, medium 10/50, bad 12/50
+2026-12-10 21:34:15    Detroit: good 8/50, medium 9/50, bad 10/50
+2026-12-10 21:34:15    reasons (a photo can have several): {'dark': 31, 'low_contrast': 7, 'rain_or_haze': 10, 'hood_or_roof': 50, 'blurry': 16, 'upside_down': 4, 'overexposed': 9}
+2026-12-10 21:34:15  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 21:34:15    sharpness: 68 / 136 / 249 / 552 / 1.58e+03
+2026-12-10 21:34:15    contrast: 35.8 / 46.1 / 55.8 / 66.2 / 78.1
+2026-12-10 21:34:15    brightness: 58.1 / 93 / 112 / 131 / 159
+2026-12-10 21:34:15    dark_frac: 0 / 0.000425 / 0.00875 / 0.0382 / 0.201
+2026-12-10 21:34:15    bright_frac: 0 / 0 / 0.0001 / 0.00505 / 0.0914
+2026-12-10 21:34:15    edge_density: 0.0504 / 0.0822 / 0.117 / 0.175 / 0.29
+2026-12-10 21:34:15    local_contrast: 3.62 / 6.4 / 9.91 / 15.8 / 25.2
+2026-12-10 21:34:15    blur_blocks: 0 / 0.0833 / 0.25 / 0.396 / 0.542
+2026-12-10 21:34:15    bottom_std: 6.72 / 14.5 / 24.1 / 36.6 / 57.7
+2026-12-10 21:34:15    bottom_edges: 0.0004 / 0.0176 / 0.0442 / 0.0959 / 0.228
+2026-12-10 21:34:15    bottom_yellow: 0 / 0 / 0 / 0 / 0.00884
+2026-12-10 21:34:15    top_bottom_diff: -31.8 / 13.3 / 49.2 / 105 / 140
+2026-12-10 21:34:16  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 21:34:17  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 21:34:18  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 21:34:19  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 21:34:20  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 21:34:21  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 21:34:22  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 21:34:23  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 21:34:24  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 21:34:25  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 21:34:25  Sheet saved: sheets/quality_rejected_NYC.png (49 tiles)
+2026-12-10 21:34:26  Sheet saved: sheets/quality_kept_NYC.png (101 tiles)
+2026-12-10 21:34:27  Sheet saved: sheets/quality_rejected_SF.png (29 tiles)
+2026-12-10 21:34:28  Sheet saved: sheets/quality_kept_SF.png (121 tiles)
+2026-12-10 21:34:29  Sheet saved: sheets/quality_rejected_Detroit.png (27 tiles)
+2026-12-10 21:34:30  Sheet saved: sheets/quality_kept_Detroit.png (123 tiles)
+2026-12-10 21:34:30  hand_check.csv written: 198 photos
+2026-12-10 21:34:30  Total size of trial_photos: 265.9 MB
+2026-12-10 21:35:18  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 21:35:56  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 21:35:56  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 21:35:56    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 21:35:56    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 21:35:56    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 21:35:56    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 21:35:56    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 21:35:56    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 21:35:56  Quality filter: rejected / total per city x class
+2026-12-10 21:35:56    NYC: good 5/50, medium 7/50, bad 5/50
+2026-12-10 21:35:56    SF: good 1/50, medium 3/50, bad 4/50
+2026-12-10 21:35:56    Detroit: good 5/50, medium 1/50, bad 5/50
+2026-12-10 21:35:56    reasons (a photo can have several): {'dark': 10, 'rain_or_haze': 10, 'blurry': 16, 'hood_or_roof': 4, 'overexposed': 3}
+2026-12-10 21:35:56  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 21:35:56    sharpness: 68 / 136 / 249 / 552 / 1.58e+03
+2026-12-10 21:35:56    contrast: 35.8 / 46.1 / 55.8 / 66.2 / 78.1
+2026-12-10 21:35:56    brightness: 58.1 / 93 / 112 / 131 / 159
+2026-12-10 21:35:56    dark_frac: 0 / 0.000425 / 0.00875 / 0.0382 / 0.201
+2026-12-10 21:35:56    bright_frac: 0 / 0 / 0.0001 / 0.00505 / 0.0914
+2026-12-10 21:35:56    edge_density: 0.0504 / 0.0822 / 0.117 / 0.175 / 0.29
+2026-12-10 21:35:56    local_contrast: 3.62 / 6.4 / 9.91 / 15.8 / 25.2
+2026-12-10 21:35:56    blur_blocks: 0 / 0.0833 / 0.25 / 0.396 / 0.542
+2026-12-10 21:35:56    bottom_std: 6.72 / 14.5 / 24.1 / 36.6 / 57.7
+2026-12-10 21:35:56    bottom_edges: 0.0004 / 0.0176 / 0.0442 / 0.0959 / 0.228
+2026-12-10 21:35:56    bottom_yellow: 0 / 0 / 0 / 0 / 0.00884
+2026-12-10 21:35:56    top_bottom_diff: -31.8 / 13.3 / 49.2 / 105 / 140
+2026-12-10 21:35:57  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 21:35:58  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 21:35:59  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 21:36:00  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 21:36:01  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 21:36:02  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 21:36:03  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 21:36:04  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 21:36:05  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 21:36:05  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 21:36:06  Sheet saved: sheets/quality_rejected_NYC.png (17 tiles)
+2026-12-10 21:36:07  Sheet saved: sheets/quality_kept_NYC.png (133 tiles)
+2026-12-10 21:36:07  Sheet saved: sheets/quality_rejected_SF.png (8 tiles)
+2026-12-10 21:36:09  Sheet saved: sheets/quality_kept_SF.png (142 tiles)
+2026-12-10 21:36:09  Sheet saved: sheets/quality_rejected_Detroit.png (11 tiles)
+2026-12-10 21:36:11  Sheet saved: sheets/quality_kept_Detroit.png (139 tiles)
+2026-12-10 21:36:11  hand_check.csv written: 198 photos
+2026-12-10 21:36:11  Total size of trial_photos: 265.9 MB
+2026-12-10 21:36:36  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 21:37:13  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 21:37:13  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 21:37:13    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 21:37:13    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 21:37:13    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 21:37:13    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 21:37:13    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 21:37:13    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 21:37:13  Quality filter: rejected / total per city x class
+2026-12-10 21:37:13    NYC: good 5/50, medium 7/50, bad 5/50
+2026-12-10 21:37:13    SF: good 1/50, medium 3/50, bad 4/50
+2026-12-10 21:37:13    Detroit: good 5/50, medium 0/50, bad 4/50
+2026-12-10 21:37:13    reasons (a photo can have several): {'dark': 10, 'rain_or_haze': 7, 'blurry': 16, 'hood_or_roof': 4, 'overexposed': 3}
+2026-12-10 21:37:13  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 21:37:13    sharpness: 68 / 136 / 249 / 552 / 1.58e+03
+2026-12-10 21:37:13    contrast: 35.8 / 46.1 / 55.8 / 66.2 / 78.1
+2026-12-10 21:37:13    brightness: 58.1 / 93 / 112 / 131 / 159
+2026-12-10 21:37:13    dark_frac: 0 / 0.000425 / 0.00875 / 0.0382 / 0.201
+2026-12-10 21:37:13    bright_frac: 0 / 0 / 0.0001 / 0.00505 / 0.0914
+2026-12-10 21:37:13    edge_density: 0.0504 / 0.0822 / 0.117 / 0.175 / 0.29
+2026-12-10 21:37:13    local_contrast: 3.62 / 6.4 / 9.91 / 15.8 / 25.2
+2026-12-10 21:37:13    blur_blocks: 0 / 0.0833 / 0.25 / 0.396 / 0.542
+2026-12-10 21:37:13    bottom_std: 6.72 / 14.5 / 24.1 / 36.6 / 57.7
+2026-12-10 21:37:13    bottom_edges: 0.0004 / 0.0176 / 0.0442 / 0.0959 / 0.228
+2026-12-10 21:37:13    bottom_yellow: 0 / 0 / 0 / 0 / 0.00884
+2026-12-10 21:37:13    top_bottom_diff: -31.8 / 13.3 / 49.2 / 105 / 140
+2026-12-10 21:37:14  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 21:37:15  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 21:37:16  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 21:37:17  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 21:37:18  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 21:37:19  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 21:37:20  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 21:37:21  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 21:37:22  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 21:37:23  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 21:37:23  Sheet saved: sheets/quality_rejected_NYC.png (17 tiles)
+2026-12-10 21:37:24  Sheet saved: sheets/quality_kept_NYC.png (133 tiles)
+2026-12-10 21:37:25  Sheet saved: sheets/quality_rejected_SF.png (8 tiles)
+2026-12-10 21:37:26  Sheet saved: sheets/quality_kept_SF.png (142 tiles)
+2026-12-10 21:37:26  Sheet saved: sheets/quality_rejected_Detroit.png (9 tiles)
+2026-12-10 21:37:28  Sheet saved: sheets/quality_kept_Detroit.png (141 tiles)
+2026-12-10 21:37:28  hand_check.csv written: 198 photos
+2026-12-10 21:37:28  Total size of trial_photos: 265.9 MB
+2026-12-10 23:38:29  Sheet saved: sheets/pano_sky_trim_compare.png (16 panos)
+2026-12-10 23:38:30  Sheet saved: sheets/flat_sky_trim_compare.png (16 photos)
+2026-12-10 23:38:56  Sheet saved: sheets/pano_pitch_compare.png (18 panos)
+2026-12-10 23:38:57  Sheet saved: sheets/flat_crop_compare.png (18 photos)
+2026-12-10 23:39:00  Sheet saved: sheets/pano_sky_trim_compare.png (16 panos)
+2026-12-10 23:39:02  Sheet saved: sheets/flat_sky_trim_compare.png (16 photos)
+2026-12-10 23:39:02  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_top': 0.3, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 23:40:02  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 23:40:02  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 23:40:02    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 23:40:02    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 23:40:02    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 23:40:02    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 23:40:02    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 23:40:02    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 23:40:02  Quality filter: rejected / total per city x class
+2026-12-10 23:40:02    NYC: good 5/50, medium 8/50, bad 6/50
+2026-12-10 23:40:02    SF: good 2/50, medium 6/50, bad 5/50
+2026-12-10 23:40:02    Detroit: good 32/50, medium 34/50, bad 42/50
+2026-12-10 23:40:02    reasons (a photo can have several): {'dark': 11, 'rain_or_haze': 26, 'blurry': 127, 'low_contrast': 1, 'hood_or_roof': 6, 'overexposed': 5}
+2026-12-10 23:40:02  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 23:40:02    sharpness: 26.9 / 55.1 / 118 / 500 / 1.58e+03
+2026-12-10 23:40:02    contrast: 28.6 / 40.7 / 49.3 / 57.3 / 68.1
+2026-12-10 23:40:02    brightness: 56.3 / 90.2 / 111 / 135 / 169
+2026-12-10 23:40:02    dark_frac: 0 / 0 / 0.00105 / 0.0242 / 0.153
+2026-12-10 23:40:02    bright_frac: 0 / 0 / 0 / 0.0006 / 0.031
+2026-12-10 23:40:02    edge_density: 0.0335 / 0.067 / 0.104 / 0.16 / 0.29
+2026-12-10 23:40:02    local_contrast: 3.03 / 5.9 / 9.47 / 15.1 / 25.2
+2026-12-10 23:40:02    blur_blocks: 0 / 0.0833 / 0.292 / 0.5 / 0.688
+2026-12-10 23:40:02    bottom_std: 4.46 / 11 / 20.9 / 32.4 / 52.8
+2026-12-10 23:40:02    bottom_edges: 0 / 0.00402 / 0.0229 / 0.0675 / 0.206
+2026-12-10 23:40:02    bottom_yellow: 0 / 0 / 0 / 0 / 0.021
+2026-12-10 23:40:02    top_bottom_diff: -51.3 / -3.49 / 25.6 / 62.5 / 120
+2026-12-10 23:40:03  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 23:40:04  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 23:40:05  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 23:40:07  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 23:40:08  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 23:40:09  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 23:40:10  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 23:40:11  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 23:40:12  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 23:40:12  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 23:40:12  Sheet saved: sheets/quality_rejected_NYC.png (19 tiles)
+2026-12-10 23:40:14  Sheet saved: sheets/quality_kept_NYC.png (131 tiles)
+2026-12-10 23:40:14  Sheet saved: sheets/quality_rejected_SF.png (13 tiles)
+2026-12-10 23:40:15  Sheet saved: sheets/quality_kept_SF.png (137 tiles)
+2026-12-10 23:40:17  Sheet saved: sheets/quality_rejected_Detroit.png (108 tiles)
+2026-12-10 23:40:17  Sheet saved: sheets/quality_kept_Detroit.png (42 tiles)
+2026-12-10 23:40:17  hand_check.csv written: 191 photos
+2026-12-10 23:40:17  Total size of trial_photos: 267.6 MB
+2026-12-10 23:40:55  Sheet saved: sheets/pano_pitch_compare.png (18 panos)
+2026-12-10 23:40:56  Sheet saved: sheets/flat_crop_compare.png (18 photos)
+2026-12-10 23:40:59  Sheet saved: sheets/pano_sky_trim_compare.png (16 panos)
+2026-12-10 23:41:01  Sheet saved: sheets/flat_sky_trim_compare.png (16 photos)
+2026-12-10 23:41:01  Re-crop from raws: 450 selected, 450 raws, settings {'pitch': -10, 'fov': 70, 'pano_top': 0.3, 'pano_trim': 0.35, 'flat_top': 0.35, 'flat_bottom': 0.2}
+2026-12-10 23:41:58  Re-crop done. Saved 450, skipped 0: {}
+2026-12-10 23:41:58  Compass check (computed vs raw compass_angle, differ = more than 30 deg):
+2026-12-10 23:41:58    Detroit pano: 150 photos, 150 with computed angle, 33 differ
+2026-12-10 23:41:58    NYC flat: 113 photos, 113 with computed angle, 10 differ
+2026-12-10 23:41:58    NYC pano: 37 photos, 22 with computed angle, 9 differ
+2026-12-10 23:41:58    SF flat: 87 photos, 87 with computed angle, 10 differ
+2026-12-10 23:41:58    SF pano: 63 photos, 63 with computed angle, 18 differ
+2026-12-10 23:41:58    flats that would fail the 30 deg road-direction rule with the computed angle: 15
+2026-12-10 23:41:58  Quality filter: rejected / total per city x class
+2026-12-10 23:41:58    NYC: good 5/50, medium 9/50, bad 4/50
+2026-12-10 23:41:58    SF: good 1/50, medium 4/50, bad 4/50
+2026-12-10 23:41:58    Detroit: good 6/50, medium 2/50, bad 5/50
+2026-12-10 23:41:58    reasons (a photo can have several): {'dark': 12, 'rain_or_haze': 4, 'blurry': 19, 'low_contrast': 1, 'hood_or_roof': 6, 'overexposed': 5}
+2026-12-10 23:41:58  Score percentiles (5 / 25 / 50 / 75 / 95):
+2026-12-10 23:41:58    sharpness: 68 / 153 / 276 / 611 / 1.58e+03
+2026-12-10 23:41:58    contrast: 28.4 / 40.5 / 49 / 57.1 / 68.1
+2026-12-10 23:41:58    brightness: 56.3 / 90.1 / 111 / 135 / 169
+2026-12-10 23:41:58    dark_frac: 0 / 0 / 0.00105 / 0.0241 / 0.15
+2026-12-10 23:41:58    bright_frac: 0 / 0 / 0 / 0.000475 / 0.0309
+2026-12-10 23:41:58    edge_density: 0.0525 / 0.0947 / 0.136 / 0.188 / 0.304
+2026-12-10 23:41:58    local_contrast: 4.21 / 7.72 / 11.8 / 17.8 / 26.6
+2026-12-10 23:41:58    blur_blocks: 0 / 0 / 0.125 / 0.25 / 0.449
+2026-12-10 23:41:58    bottom_std: 4.44 / 11 / 20.7 / 32.3 / 52.8
+2026-12-10 23:41:58    bottom_edges: 0 / 0.00952 / 0.0329 / 0.0849 / 0.245
+2026-12-10 23:41:58    bottom_yellow: 0 / 0 / 0 / 0 / 0.0207
+2026-12-10 23:41:58    top_bottom_diff: -51.3 / -3.54 / 25.6 / 62.5 / 120
+2026-12-10 23:41:59  Sheet saved: sheets/NYC_good.png (50 tiles)
+2026-12-10 23:42:00  Sheet saved: sheets/NYC_medium.png (50 tiles)
+2026-12-10 23:42:01  Sheet saved: sheets/NYC_bad.png (50 tiles)
+2026-12-10 23:42:02  Sheet saved: sheets/SF_good.png (50 tiles)
+2026-12-10 23:42:03  Sheet saved: sheets/SF_medium.png (50 tiles)
+2026-12-10 23:42:04  Sheet saved: sheets/SF_bad.png (50 tiles)
+2026-12-10 23:42:05  Sheet saved: sheets/Detroit_good.png (50 tiles)
+2026-12-10 23:42:06  Sheet saved: sheets/Detroit_medium.png (50 tiles)
+2026-12-10 23:42:07  Sheet saved: sheets/Detroit_bad.png (50 tiles)
+2026-12-10 23:42:07  Sheet saved: sheets/size_compare.png (6 examples)
+2026-12-10 23:42:07  Sheet saved: sheets/quality_rejected_NYC.png (18 tiles)
+2026-12-10 23:42:09  Sheet saved: sheets/quality_kept_NYC.png (132 tiles)
+2026-12-10 23:42:09  Sheet saved: sheets/quality_rejected_SF.png (9 tiles)
+2026-12-10 23:42:11  Sheet saved: sheets/quality_kept_SF.png (141 tiles)
+2026-12-10 23:42:11  Sheet saved: sheets/quality_rejected_Detroit.png (13 tiles)
+2026-12-10 23:42:12  Sheet saved: sheets/quality_kept_Detroit.png (137 tiles)
+2026-12-10 23:42:12  hand_check.csv written: 198 photos
+2026-12-10 23:42:12  Total size of trial_photos: 267.6 MB

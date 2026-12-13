@@ -1,0 +1,7 @@
+- generic [ref=e3]:
+  - banner [ref=e5]:
+    - link "StreetGrade" [ref=e7] [cursor=pointer]:
+      - /url: /
+    - search [ref=e8]:
+      - combobox "Search for a street by name" [ref=e9]
+  - generic [ref=e10]: Loading road data…
